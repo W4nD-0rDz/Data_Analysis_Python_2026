@@ -1,0 +1,101 @@
+Producto,Categoría,Precio,Producto_normalizado,Categoría_normalizado,Código_Categoría
+Acero,Metal,13.54,acero,Metal,CAT002
+Plexiglás,Polímero/Sintético,45.1,plexiglás,Polímero sintético,CAT004
+Latón,Metal,35.64,latón,Metal,CAT002
+Granito,Piedra Natural,61.61,granito,Piedra natural,CAT003
+Acero,Metal,14.28,acero,Metal,CAT002
+Plástico,Polímero/Sintético,77.0,plástico,Polímero sintético,CAT004
+MADERA,Madera,93.26,madera,Madera,CAT001
+Plexiglás,Polímero/Sintético,86.45,plexiglás,Polímero sintético,CAT004
+MADERA,Madera,89.74,madera,Madera,CAT001
+Latón,Metal,42.01,latón,Metal,CAT002
+Latón,Metal,55.19,latón,Metal,CAT002
+Plexiglás,Polímero/Sintético,63.49,plexiglás,Polímero sintético,CAT004
+Plexiglás,Polímero/Sintético,48.06,plexiglás,Polímero sintético,CAT004
+VIDRIO,Vidrio,41.88,vidrio,Vidrio,CAT005
+Granito,Piedra Natural,73.99,granito,Piedra natural,CAT003
+Goma,Polímero/Sintético,57.23,goma,Polímero sintético,CAT004
+Plástico,Polímero/Sintético,69.47,plástico,Polímero sintético,CAT004
+MADERA,Madera,31.1,madera,Madera,CAT001
+VIDRIO,Vidrio,33.11,vidrio,Vidrio,CAT005
+Vinilo,Polímero/Sintético,47.71,vinilo,Polímero sintético,CAT004
+Vinilo,Polímero/Sintético,39.31,vinilo,Polímero sintético,CAT004
+Plexiglás,Polímero/Sintético,23.68,plexiglás,Polímero sintético,CAT004
+MADERA,Madera,20.39,madera,Madera,CAT001
+Plástico,Polímero/Sintético,38.12,plástico,Polímero sintético,CAT004
+Goma,Polímero/Sintético,84.59,goma,Polímero sintético,CAT004
+VIDRIO,Vidrio,62.84,vidrio,Vidrio,CAT005
+Aluminio,Metal,84.5,aluminio,Metal,CAT002
+MADERA,Madera,87.47,madera,Madera,CAT001
+MADERA,Madera,62.95,madera,Madera,CAT001
+Granito,Piedra Natural,89.67,granito,Piedra natural,CAT003
+Granito,Piedra Natural,71.05,granito,Piedra natural,CAT003
+Plástico,Polímero/Sintético,10.14,plástico,Polímero sintético,CAT004
+Plástico,Polímero/Sintético,30.56,plástico,Polímero sintético,CAT004
+Latón,Metal,95.49,latón,Metal,CAT002
+Goma,Polímero/Sintético,90.57,goma,Polímero sintético,CAT004
+Granito,Piedra Natural,65.66,granito,Piedra natural,CAT003
+Plástico,Polímero/Sintético,53.82,plástico,Polímero sintético,CAT004
+Acero,Metal,23.82,acero,Metal,CAT002
+Acero,Metal,23.27,acero,Metal,CAT002
+Goma,Polímero/Sintético,24.35,goma,Polímero sintético,CAT004
+Latón,Metal,50.15,latón,Metal,CAT002
+MADERA,Madera,71.87,madera,Madera,CAT001
+Plástico,Polímero/Sintético,43.32,plástico,Polímero sintético,CAT004
+Granito,Piedra Natural,67.88,granito,Piedra natural,CAT003
+Granito,Piedra Natural,76.14,granito,Piedra natural,CAT003
+Piedra,Piedra Natural,64.51,piedra,Piedra natural,CAT003
+MADERA,Madera,12.58,madera,Madera,CAT001
+Aluminio,Metal,57.38,aluminio,Metal,CAT002
+Piedra,Piedra Natural,81.92,piedra,Piedra natural,CAT003
+Vinilo,Polímero/Sintético,63.93,vinilo,Polímero sintético,CAT004
+Latón,Metal,13.67,latón,Metal,CAT002
+Acero,Metal,47.63,acero,Metal,CAT002
+Latón,Metal,32.78,latón,Metal,CAT002
+Plexiglás,Polímero/Sintético,14.71,plexiglás,Polímero sintético,CAT004
+MADERA,Madera,24.4,madera,Madera,CAT001
+Piedra,Piedra Natural,18.87,piedra,Piedra natural,CAT003
+Plexiglás,Polímero/Sintético,19.77,plexiglás,Polímero sintético,CAT004
+Piedra,Piedra Natural,41.81,piedra,Piedra natural,CAT003
+Aluminio,Metal,96.99,aluminio,Metal,CAT002
+Aluminio,Metal,11.94,aluminio,Metal,CAT002
+MADERA,Madera,11.76,madera,Madera,CAT001
+VIDRIO,Vidrio,66.96,vidrio,Vidrio,CAT005
+Aluminio,Metal,85.75,aluminio,Metal,CAT002
+VIDRIO,Vidrio,18.41,vidrio,Vidrio,CAT005
+Granito,Piedra Natural,75.43,granito,Piedra natural,CAT003
+Vinilo,Polímero/Sintético,85.84,vinilo,Polímero sintético,CAT004
+VIDRIO,Vidrio,51.08,vidrio,Vidrio,CAT005
+Latón,Metal,19.11,latón,Metal,CAT002
+Acero,Metal,10.68,acero,Metal,CAT002
+MADERA,Madera,43.84,madera,Madera,CAT001
+VIDRIO,Vidrio,77.4,vidrio,Vidrio,CAT005
+Latón,Metal,13.21,latón,Metal,CAT002
+Acero,Metal,99.21,acero,Metal,CAT002
+Goma,Polímero/Sintético,60.34,goma,Polímero sintético,CAT004
+Plexiglás,Polímero/Sintético,32.31,plexiglás,Polímero sintético,CAT004
+Goma,Polímero/Sintético,84.52,goma,Polímero sintético,CAT004
+VIDRIO,Vidrio,84.17,vidrio,Vidrio,CAT005
+Piedra,Piedra Natural,14.53,piedra,Piedra natural,CAT003
+Vinilo,Polímero/Sintético,54.53,vinilo,Polímero sintético,CAT004
+Plexiglás,Polímero/Sintético,83.95,plexiglás,Polímero sintético,CAT004
+Plástico,Polímero/Sintético,18.75,plástico,Polímero sintético,CAT004
+Plexiglás,Polímero/Sintético,46.34,plexiglás,Polímero sintético,CAT004
+Vinilo,Polímero/Sintético,91.37,vinilo,Polímero sintético,CAT004
+Aluminio,Metal,63.53,aluminio,Metal,CAT002
+Piedra,Piedra Natural,25.7,piedra,Piedra natural,CAT003
+Goma,Polímero/Sintético,54.78,goma,Polímero sintético,CAT004
+Vinilo,Polímero/Sintético,29.59,vinilo,Polímero sintético,CAT004
+MADERA,Madera,14.68,madera,Madera,CAT001
+Vinilo,Polímero/Sintético,52.02,vinilo,Polímero sintético,CAT004
+Plástico,Polímero/Sintético,26.3,plástico,Polímero sintético,CAT004
+MADERA,Madera,87.38,madera,Madera,CAT001
+Goma,Polímero/Sintético,60.06,goma,Polímero sintético,CAT004
+Granito,Piedra Natural,68.56,granito,Piedra natural,CAT003
+Granito,Piedra Natural,62.8,granito,Piedra natural,CAT003
+Latón,Metal,67.39,latón,Metal,CAT002
+VIDRIO,Vidrio,80.31,vidrio,Vidrio,CAT005
+Granito,Piedra Natural,10.67,granito,Piedra natural,CAT003
+Plexiglás,Polímero/Sintético,59.53,plexiglás,Polímero sintético,CAT004
+Plástico,Polímero/Sintético,31.13,plástico,Polímero sintético,CAT004
+MADERA,Madera,56.6,madera,Madera,CAT001

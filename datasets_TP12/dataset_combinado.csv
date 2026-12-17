@@ -1,0 +1,1001 @@
+ID_Taller,ID_Participante,Asistió,Puntaje,Nombre,Edad,Ciudad,Nombre_Taller
+8,408,True,3.68,Jackquelin Gonzalo,34,Avellaneda,Big Data y Procesamiento de Datos
+3,203,True,4.05,Natassia Endon,35,San Fernando,Estadística para Análisis de Datos
+5,55,True,4.87,Daloris Fruser,40,Berisso,Análisis de Datos con R
+6,296,True,5.16,Addy Lorant,29,Tigre,Minería de Datos y Machine Learning
+7,427,True,5.68,Laurens Gladdor,33,Punta Lara,Análisis de Datos en SQL
+10,210,True,2.89,Quent Thoresbie,36,La Plata,Data Science para No Científicos
+4,84,True,4.0,Velvet McGurk,25,Hurlingham,Python para Análisis de Datos
+7,207,True,7.84,Barris Neale,32,Malvinas Argentinas,Análisis de Datos en SQL
+3,893,True,7.38,Yetty Gellion,32,Vicente López,Estadística para Análisis de Datos
+9,139,True,4.83,Melessa Guierre,36,Tres de Febrero,Análisis Predictivo y Modelado Estadístico
+1,11,True,7.05,Clemence De Clairmont,39,Tigre,Introducción al Análisis de Datos con Excel
+2,602,True,4.8,Oberon Peealess,38,Merlo,Visualización de Datos con Power BI
+2,862,False,5.6,Woodie Didball,40,Ezeiza,Visualización de Datos con Power BI
+8,958,True,5.98,Hewett Bossel,36,Moreno,Big Data y Procesamiento de Datos
+3,823,True,3.76,Jarad Lardner,36,Marcos Paz,Estadística para Análisis de Datos
+7,627,True,4.19,Jourdan Commuzzo,37,Ensenada,Análisis de Datos en SQL
+3,863,True,,Hynda Hallifax,32,Quilmes,Estadística para Análisis de Datos
+9,839,True,7.51,Wolfie Julyan,40,Lanús,Análisis Predictivo y Modelado Estadístico
+9,449,True,5.88,Willie Brigstock,35,Tigre,Análisis Predictivo y Modelado Estadístico
+1,871,True,6.61,Laureen Ventam,39,Morovín,Introducción al Análisis de Datos con Excel
+4,464,True,5.3,Alair Miguel,38,Vicente López,Python para Análisis de Datos
+1,341,True,4.22,Shanta Kayser,41,Esteban Echeverría,Introducción al Análisis de Datos con Excel
+1,161,True,9.44,Olvan Danielczyk,31,Castro Barros,Introducción al Análisis de Datos con Excel
+7,247,True,3.82,Mina Tamas,36,Banfield,Análisis de Datos en SQL
+1,511,True,7.41,Fergus Weitzel,31,José C. Paz,Introducción al Análisis de Datos con Excel
+9,319,True,5.74,Christye Clavering,40,Hurlingham,Análisis Predictivo y Modelado Estadístico
+3,213,True,6.33,Ronalda McMechan,36,Florencio Varela,Estadística para Análisis de Datos
+10,110,True,6.63,Teodoro Andersch,38,Banfield,Data Science para No Científicos
+3,123,True,6.53,Lorenza Kopps,33,Adrogué,Estadística para Análisis de Datos
+8,938,True,3.16,Matt Grugerr,43,Quilmes,Big Data y Procesamiento de Datos
+7,507,True,7.85,Addison O'Keenan,37,Tigre,Análisis de Datos en SQL
+9,149,True,7.33,Gertrude Leverage,32,Hurlingham,Análisis Predictivo y Modelado Estadístico
+1,361,True,5.23,Leopold Dacke,38,Quilmes,Introducción al Análisis de Datos con Excel
+9,909,True,6.8,Kenny Paliser,33,San Miguel,Análisis Predictivo y Modelado Estadístico
+7,867,False,7.2,Padgett Hails,28,General Rodríguez,Análisis de Datos en SQL
+1,21,True,6.19,Walsh Fellgett,30,Ituzaingó,Introducción al Análisis de Datos con Excel
+7,807,True,7.75,Raf Foskin,32,Banfield,Análisis de Datos en SQL
+10,370,True,8.34,Rodolph Briamo,25,La Matanza,Data Science para No Científicos
+5,275,True,6.42,Myrtie Tollmache,27,Avellaneda,Análisis de Datos con R
+5,95,True,5.99,Mohandis Jzak,24,Vicente López,Análisis de Datos con R
+8,538,True,4.77,Hortensia Bucklan,30,Berazategui,Big Data y Procesamiento de Datos
+9,859,True,5.04,Effie Martt,28,Pilar,Análisis Predictivo y Modelado Estadístico
+10,780,True,6.79,Bidget Druce,40,Marcos Paz,Data Science para No Científicos
+5,955,True,6.96,Zorina Arkow,32,Merlo,Análisis de Datos con R
+10,540,True,6.21,Krystle Birks,34,General Rodríguez,Data Science para No Científicos
+1,541,True,6.93,Gasparo Borsi,23,Moreno,Introducción al Análisis de Datos con Excel
+10,40,True,5.5,Barth Josiah,35,Adrogué,Data Science para No Científicos
+7,47,True,3.77,Olenka Andryushin,40,Marcos Paz,Análisis de Datos en SQL
+1,681,True,7.05,Vanny Bake,40,Morón,Introducción al Análisis de Datos con Excel
+9,949,True,2.33,Wenda Corrin,31,La Plata,Análisis Predictivo y Modelado Estadístico
+5,465,True,9.48,Nickolas Farrand,34,Lomas de Zamora,Análisis de Datos con R
+4,804,True,8.68,Rutger Ollier,35,Punta Lara,Python para Análisis de Datos
+1,71,True,4.47,Kennie Arnaut,23,Tres de Febrero,Introducción al Análisis de Datos con Excel
+8,788,True,8.23,Ekaterina Rosettini,28,Malvinas Argentinas,Big Data y Procesamiento de Datos
+5,695,True,5.04,Demetris Ikin,32,La Plata,Análisis de Datos con R
+2,922,True,5.61,Pieter Matuszyk,36,Lomas de Zamora,Visualización de Datos con Power BI
+9,179,True,5.53,Dolorita Queyos,29,Adrogué,Análisis Predictivo y Modelado Estadístico
+7,597,True,5.92,Halsey Pinwill,31,Berisso,Análisis de Datos en SQL
+10,30,True,1.57,Brok Crosser,35,Esteban Echeverría,Data Science para No Científicos
+1,891,True,4.29,Derril Coling,33,Ensenada,Introducción al Análisis de Datos con Excel
+9,829,False,6.32,Keene Seaman,35,Avellaneda,Análisis Predictivo y Modelado Estadístico
+8,888,True,4.19,Tamiko Housam,33,Berazategui,Big Data y Procesamiento de Datos
+8,458,True,6.83,Bettine Barlace,30,Marcos Paz,Big Data y Procesamiento de Datos
+4,4,True,6.91,Garwin Matysik,31,Pilar,Python para Análisis de Datos
+6,66,True,8.5,Gerty Croley,24,Tres de Febrero,Minería de Datos y Machine Learning
+7,667,True,5.73,Olva Maulkin,27,Escobar,Análisis de Datos en SQL
+2,722,True,7.33,Rhona Whyte,33,José C. Paz,Visualización de Datos con Power BI
+6,226,True,4.98,Elijah Keavy,36,Banfield,Minería de Datos y Machine Learning
+6,236,True,5.46,Mike Signe,36,Hurlingham,Minería de Datos y Machine Learning
+5,265,True,6.86,Myra Croshaw,27,Lanús,Análisis de Datos con R
+5,385,True,4.67,Rodi Kemster,37,Vicente López,Análisis de Datos con R
+2,842,True,4.1,Skipp Deakes,32,Florencio Varela,Visualización de Datos con Power BI
+9,999,True,6.24,Hernando Elmore,33,Merlo,Análisis Predictivo y Modelado Estadístico
+8,98,True,6.85,Merralee Mixon,37,Ituzaingó,Big Data y Procesamiento de Datos
+1,241,True,6.04,Sherwin Mussilli,31,Quilmes,Introducción al Análisis de Datos con Excel
+9,329,True,8.16,Arden Dikels,36,Vicente López,Análisis Predictivo y Modelado Estadístico
+4,224,True,6.36,Allsun Stanway,33,Punta Lara,Python para Análisis de Datos
+10,350,True,8.79,Joeann Troth,35,San Isidro,Data Science para No Científicos
+4,114,False,5.25,Caty Norledge,38,Malvinas Argentinas,Python para Análisis de Datos
+1,821,True,7.64,Gilbertina Cleworth,31,Ezeiza,Introducción al Análisis de Datos con Excel
+9,19,True,6.33,Elnora Manion,33,San Fernando,Análisis Predictivo y Modelado Estadístico
+7,397,True,6.98,Nat McDonogh,36,Lomas de Zamora,Análisis de Datos en SQL
+8,178,True,4.44,Aretha Seear,35,Banfield,Big Data y Procesamiento de Datos
+9,169,True,4.89,Michel Duckett,29,La Plata,Análisis Predictivo y Modelado Estadístico
+3,303,True,6.17,Alexia Craghead,43,Monte,Estadística para Análisis de Datos
+2,972,True,5.38,Danica Grundle,25,Escobar,Visualización de Datos con Power BI
+4,414,True,5.97,Elnar Diddams,35,Marcos Paz,Python para Análisis de Datos
+9,479,True,6.3,Carr Seres,36,Merlo,Análisis Predictivo y Modelado Estadístico
+2,702,True,8.0,Andromache Fassbindler,34,Adrogué,Visualización de Datos con Power BI
+6,176,True,3.3,Shelby Woonton,33,Adrogué,Minería de Datos y Machine Learning
+10,440,True,6.5,Scottie Czyz,34,San Martín,Data Science para No Científicos
+10,740,True,4.25,Shela Storrie,30,Banfield,Data Science para No Científicos
+5,365,True,3.95,Nikolas Haistwell,37,Lanús,Análisis de Datos con R
+3,23,True,8.12,Vivien Colliar,34,Tigre,Estadística para Análisis de Datos
+8,158,True,5.33,Aigneis Remirez,38,Ezeiza,Big Data y Procesamiento de Datos
+7,297,False,8.43,Carla Keiley,27,Moreno,Análisis de Datos en SQL
+2,392,True,5.29,Sheffield Kynan,29,Merlo,Visualización de Datos con Power BI
+5,705,True,8.75,Shannon Scarf,37,Marcos Paz,Análisis de Datos con R
+8,18,True,5.39,Minda McKinless,33,Castro Barros,Big Data y Procesamiento de Datos
+10,220,True,8.09,Antonin Gillease,43,Hurlingham,Data Science para No Científicos
+1,631,True,5.11,Antonin Tripony,41,Ituzaingó,Introducción al Análisis de Datos con Excel
+2,482,True,8.18,Bogey Cawdell,30,Banfield,Visualización de Datos con Power BI
+10,580,True,6.23,Bobbye Tomblin,36,Tres de Febrero,Data Science para No Científicos
+10,990,True,4.02,Lorianna Newtown,35,Lomas de Zamora,Data Science para No Científicos
+5,605,True,5.64,Lorne Kieran,36,Adrogué,Análisis de Datos con R
+1,321,True,5.6,Lydia Giannotti,42,La Plata,Introducción al Análisis de Datos con Excel
+10,20,True,7.76,Clarisse Kluge,37,San Martín,Data Science para No Científicos
+7,177,True,6.67,Pierrette Coggeshall,32,Berazategui,Análisis de Datos en SQL
+9,29,True,7.03,Etan McAster,35,Florencio Varela,Análisis Predictivo y Modelado Estadístico
+7,97,True,8.25,Pamelina Harry,28,Castro Barros,Análisis de Datos en SQL
+6,916,True,7.07,Maurise Giannini,39,San Isidro,Minería de Datos y Machine Learning
+6,276,True,6.33,Xena Splaven,30,Banfield,Minería de Datos y Machine Learning
+1,831,True,4.54,Adolph Schleicher,37,Ensenada,Introducción al Análisis de Datos con Excel
+2,232,True,7.31,Erica Samarth,34,La Matanza,Visualización de Datos con Power BI
+1,791,True,6.35,Agata Hatterslay,26,Morón,Introducción al Análisis de Datos con Excel
+7,127,True,4.41,Ferrel Davet,33,Banfield,Análisis de Datos en SQL
+9,629,True,6.88,Blanch Ferns,32,Moreno,Análisis Predictivo y Modelado Estadístico
+5,585,True,5.62,Jard Tams,23,La Plata,Análisis de Datos con R
+7,417,True,7.7,Rahal Moss,27,Avellaneda,Análisis de Datos en SQL
+6,6,True,6.16,Jillene Spellard,38,San Miguel,Minería de Datos y Machine Learning
+7,467,False,4.5,Katharina Cossans,43,Berisso,Análisis de Datos en SQL
+1,181,True,7.59,Hadleigh Spedding,31,Morón,Introducción al Análisis de Datos con Excel
+5,25,True,6.71,Trixi Hurleston,31,Merlo,Análisis de Datos con R
+10,380,True,6.59,Wren Di Gregorio,39,Punta Lara,Data Science para No Científicos
+8,898,True,7.19,Maude Rumble,30,Berisso,Big Data y Procesamiento de Datos
+1,301,True,5.07,Kimbell Gunby,27,Morón,Introducción al Análisis de Datos con Excel
+1,661,True,10.55,Trumaine Scandrett,29,San Fernando,Introducción al Análisis de Datos con Excel
+10,750,True,4.99,Alexia Sharrocks,26,Tres de Febrero,Data Science para No Científicos
+5,435,True,7.09,Melva Saddleton,34,Ituzaingó,Análisis de Datos con R
+3,713,True,4.12,Oren Prati,23,Cañuelas,Estadística para Análisis de Datos
+9,349,True,4.86,Chariot Stockford,40,Berisso,Análisis Predictivo y Modelado Estadístico
+4,404,True,5.86,Desiri Smithend,33,San Fernando,Python para Análisis de Datos
+8,728,True,5.9,Gisella Paver,41,Tigre,Big Data y Procesamiento de Datos
+8,78,True,4.28,Fanchon Kiessel,31,San Fernando,Big Data y Procesamiento de Datos
+8,118,True,5.0,Blair Lancley,30,Avellaneda,Big Data y Procesamiento de Datos
+1,551,True,4.8,Rhianna Starmer,36,Berisso,Introducción al Análisis de Datos con Excel
+3,913,True,8.1,Eddie Scarre,32,Punta Lara,Estadística para Análisis de Datos
+8,198,True,7.17,Boy Caseley,34,La Plata,Big Data y Procesamiento de Datos
+10,790,True,5.73,Harper Jovey,35,General Rodríguez,Data Science para No Científicos
+5,515,True,4.88,Kristos Lengthorn,34,Pilar,Análisis de Datos con R
+5,545,True,4.01,Rochester Helgass,34,San Isidro,Análisis de Datos con R
+6,456,True,5.24,Thatcher Kittles,31,Vicente López,Minería de Datos y Machine Learning
+6,626,True,8.12,Cody Anders,25,Castro Barros,Minería de Datos y Machine Learning
+4,94,True,9.87,Gustave Brader,29,Marcos Paz,Python para Análisis de Datos
+6,506,True,7.63,Ardelia Hawse,29,Ituzaingó,Minería de Datos y Machine Learning
+1,111,True,7.61,Adelina Dunlap,34,Esteban Echeverría,Introducción al Análisis de Datos con Excel
+1,121,True,6.03,Debi Lindback,33,Florencio Varela,Introducción al Análisis de Datos con Excel
+6,396,True,6.48,Eliza Mitchiner,30,Escobar,Minería de Datos y Machine Learning
+8,678,True,5.68,Addison Roscow,28,San Isidro,Big Data y Procesamiento de Datos
+6,26,True,7.47,Jeana Vitet,36,La Matanza,Minería de Datos y Machine Learning
+8,868,True,4.71,Blithe Laughrey,32,Adrogué,Big Data y Procesamiento de Datos
+1,741,True,5.21,Adelbert Van Oort,30,Merlo,Introducción al Análisis de Datos con Excel
+9,189,True,6.82,Hetti Giurio,43,General Rodríguez,Análisis Predictivo y Modelado Estadístico
+6,636,True,8.15,Reggi Upward,32,La Matanza,Minería de Datos y Machine Learning
+9,849,True,6.69,Georges Sholl,36,Morón,Análisis Predictivo y Modelado Estadístico
+2,32,True,5.71,Gifford Cuxon,31,Tigre,Visualización de Datos con Power BI
+8,388,True,6.65,Britteny Nicholl,38,Merlo,Big Data y Procesamiento de Datos
+6,136,True,5.6,Reggie Boissier,39,Esteban Echeverría,Minería de Datos y Machine Learning
+4,774,False,3.52,Reiko Bainton,34,Lanús,Python para Análisis de Datos
+5,145,True,4.5,Randy Flaonier,33,Morón,Análisis de Datos con R
+3,733,True,5.58,Maris Eliet,30,Moreno,Estadística para Análisis de Datos
+4,814,True,8.76,Emmie Talby,30,Castro Barros,Python para Análisis de Datos
+1,441,True,5.66,Joice Lody,34,Monte,Introducción al Análisis de Datos con Excel
+7,87,True,4.91,Eziechiele Butner,25,Lomas de Zamora,Análisis de Datos en SQL
+9,299,True,7.07,Betsey Real,25,Lomas de Zamora,Análisis Predictivo y Modelado Estadístico
+10,310,True,7.22,Melisent Bould,33,Berisso,Data Science para No Científicos
+9,219,True,3.15,Gabi Smeaton,37,San Martín,Análisis Predictivo y Modelado Estadístico
+2,632,True,5.41,Tibold Goacher,37,Malvinas Argentinas,Visualización de Datos con Power BI
+8,928,True,4.23,Adelice Butcher,33,Morón,Big Data y Procesamiento de Datos
+8,738,True,5.94,Carlota Synnott,31,Hurlingham,Big Data y Procesamiento de Datos
+7,877,True,3.43,Kenton Tebbs,28,Avellaneda,Análisis de Datos en SQL
+8,28,True,4.44,Tommie Blampey,30,Banfield,Big Data y Procesamiento de Datos
+2,452,True,4.74,Darryl Harraway,37,Quilmes,Visualización de Datos con Power BI
+4,594,True,7.17,Channa Mixon,40,Morón,Python para Análisis de Datos
+8,858,True,5.22,Hoyt MacVean,35,Avellaneda,Big Data y Procesamiento de Datos
+3,993,True,5.57,Payton Jerdein,39,Berisso,Estadística para Análisis de Datos
+3,33,True,7.76,Lucille Wisden,33,La Matanza,Estadística para Análisis de Datos
+6,486,True,6.03,Wilden Larkins,39,Escobar,Minería de Datos y Machine Learning
+5,395,True,4.96,Jammal Treeby,44,Vicente López,Análisis de Datos con R
+10,1000,True,5.74,Ric Bohey,29,Ezeiza,Data Science para No Científicos
+1,471,True,7.27,Son De Morena,28,General Rodríguez,Introducción al Análisis de Datos con Excel
+2,822,True,6.61,Saxon Ort,25,La Matanza,Visualización de Datos con Power BI
+9,289,True,7.05,Marina Luppitt,37,Punta Lara,Análisis Predictivo y Modelado Estadístico
+1,141,True,6.01,Pennie Alldre,38,Banfield,Introducción al Análisis de Datos con Excel
+4,234,True,6.35,Grove Mollon,29,San Fernando,Python para Análisis de Datos
+6,536,True,5.87,Alfons Vinsen,28,Tigre,Minería de Datos y Machine Learning
+3,163,False,4.54,Ingaberg Pilbeam,30,Morovín,Estadística para Análisis de Datos
+3,473,True,6.82,Brear Challenger,42,Banfield,Estadística para Análisis de Datos
+5,625,True,6.72,Anatol Bernhardsson,36,Florencio Varela,Análisis de Datos con R
+6,856,True,6.51,Wanids Coey,34,Morón,Minería de Datos y Machine Learning
+2,682,True,6.09,Lenard Bonass,28,Castro Barros,Visualización de Datos con Power BI
+7,477,True,6.11,Raleigh Pallatina,34,José C. Paz,Análisis de Datos en SQL
+3,763,True,5.46,Talbert Roycroft,35,Lomas de Zamora,Estadística para Análisis de Datos
+9,509,True,4.87,Berty Seager,38,San Isidro,Análisis Predictivo y Modelado Estadístico
+3,383,True,5.98,Baldwin Rodenhurst,41,Lomas de Zamora,Estadística para Análisis de Datos
+5,125,True,,Jackquelin Danick,22,Morón,Análisis de Datos con R
+5,345,False,3.3,Brocky Culshew,42,Quilmes,Análisis de Datos con R
+9,369,False,4.54,Lucais Flancinbaum,28,General Rodríguez,Análisis Predictivo y Modelado Estadístico
+6,126,True,4.32,Hershel Antonazzi,30,Lomas de Zamora,Minería de Datos y Machine Learning
+8,598,True,5.0,Tabb Jimson,27,Marcos Paz,Big Data y Procesamiento de Datos
+2,792,True,7.03,Linea Neagle,37,San Miguel,Visualización de Datos con Power BI
+4,104,True,5.06,Clotilda Avesque,33,Morón,Python para Análisis de Datos
+9,989,True,3.48,Garold Gregoriou,28,Merlo,Análisis Predictivo y Modelado Estadístico
+1,211,True,2.97,Ernesto Armistead,36,Ituzaingó,Introducción al Análisis de Datos con Excel
+7,727,True,5.3,Emmy Tidcomb,32,Tigre,Análisis de Datos en SQL
+6,696,True,5.02,Giles Lieber,26,Lomas de Zamora,Minería de Datos y Machine Learning
+6,406,True,3.53,Weylin Wortt,27,Ensenada,Minería de Datos y Machine Learning
+3,333,True,6.34,Lenard Farndon,32,Avellaneda,Estadística para Análisis de Datos
+10,320,True,4.26,Gaultiero Casetta,20,Moreno,Data Science para No Científicos
+8,698,True,5.26,Grove Frigot,32,Cañuelas,Big Data y Procesamiento de Datos
+2,342,True,5.18,Marigold Roth,30,Castro Barros,Visualización de Datos con Power BI
+1,621,True,7.75,Bill Ancketill,35,Hurlingham,Introducción al Análisis de Datos con Excel
+7,287,True,4.06,Mellisent Beck,35,San Miguel,Análisis de Datos en SQL
+2,212,True,7.48,Harriet Rebbeck,34,Berazategui,Visualización de Datos con Power BI
+5,355,True,6.72,Robbin Yvens,36,Hurlingham,Análisis de Datos con R
+8,568,True,5.55,Armand Yourell,45,Avellaneda,Big Data y Procesamiento de Datos
+4,64,True,6.19,Weston Benterman,30,Vicente López,Python para Análisis de Datos
+8,108,True,8.9,Chiarra Mayler,32,Florencio Varela,Big Data y Procesamiento de Datos
+3,633,True,5.52,Marne Agus,31,General Rodríguez,Estadística para Análisis de Datos
+7,787,True,6.67,Andeee Hutchins,37,Quilmes,Análisis de Datos en SQL
+6,776,False,6.76,Lyndsey Kimbrey,35,Ezeiza,Minería de Datos y Machine Learning
+3,613,True,5.43,Liam Toward,39,Punta Lara,Estadística para Análisis de Datos
+3,83,True,4.76,Randie Thebe,34,Lomas de Zamora,Estadística para Análisis de Datos
+1,881,True,7.1,Ethelin Barnewille,34,San Martín,Introducción al Análisis de Datos con Excel
+9,379,True,6.57,Shara Pixton,35,Quilmes,Análisis Predictivo y Modelado Estadístico
+3,563,False,4.68,Caterina Pinney,41,Punta Lara,Estadística para Análisis de Datos
+7,147,True,6.66,Nolie Britland,34,Vicente López,Análisis de Datos en SQL
+7,157,False,5.29,Tymothy Lightbowne,33,Banfield,Análisis de Datos en SQL
+4,744,True,4.9,Florie Francklyn,29,Lanús,Python para Análisis de Datos
+6,196,True,8.42,Andrus Tansley,32,Malvinas Argentinas,Minería de Datos y Machine Learning
+9,959,True,5.73,Anitra Jiggens,30,Monte,Análisis Predictivo y Modelado Estadístico
+10,410,True,7.0,Andrus Wyson,30,Quilmes,Data Science para No Científicos
+1,81,True,7.08,Lucias Farnon,33,Castro Barros,Introducción al Análisis de Datos con Excel
+9,209,True,3.77,Stafani Burbidge,39,Merlo,Análisis Predictivo y Modelado Estadístico
+2,72,False,8.53,Hermy Smurfitt,41,José C. Paz,Visualización de Datos con Power BI
+3,223,True,5.05,Teodor Cloute,35,José C. Paz,Estadística para Análisis de Datos
+6,986,True,6.77,Glendon Gomm,31,Quilmes,Minería de Datos y Machine Learning
+4,954,True,8.49,Giorgio Delacroix,34,General Rodríguez,Python para Análisis de Datos
+10,190,True,7.64,Roberto Clilverd,39,Florencio Varela,Data Science para No Científicos
+10,10,True,4.01,Adeline Matiasek,45,San Martín,Data Science para No Científicos
+4,924,True,5.39,Gwenneth Meynell,38,Castro Barros,Python para Análisis de Datos
+6,736,True,4.71,Ira Dunstone,28,Berazategui,Minería de Datos y Machine Learning
+9,879,True,5.94,Hilliary Huot,32,Moreno,Análisis Predictivo y Modelado Estadístico
+2,672,True,3.23,Modesty Colvin,35,Morón,Visualización de Datos con Power BI
+4,424,False,7.91,Barbra Pernell,36,Berisso,Python para Análisis de Datos
+6,596,True,9.82,Araldo Belford,27,Lomas de Zamora,Minería de Datos y Machine Learning
+3,543,True,5.21,Alis Markson,35,Avellaneda,Estadística para Análisis de Datos
+5,425,False,7.01,Kippar Lucius,33,Cañuelas,Análisis de Datos con R
+2,262,True,5.94,Bernard Olenchenko,37,General Rodríguez,Visualización de Datos con Power BI
+6,526,True,5.96,Gretna Krojn,33,Escobar,Minería de Datos y Machine Learning
+9,419,True,7.84,Winn Aaron,38,La Plata,Análisis Predictivo y Modelado Estadístico
+3,853,True,6.6,Elle Spatig,31,San Miguel,Estadística para Análisis de Datos
+8,48,False,6.41,Marcelline Treleaven,36,Ezeiza,Big Data y Procesamiento de Datos
+6,376,True,3.88,Trueman Drivers,39,Lomas de Zamora,Minería de Datos y Machine Learning
+3,343,True,7.63,Val Mills,23,Morón,Estadística para Análisis de Datos
+6,866,True,7.84,Urbain Howsego,29,General Rodríguez,Minería de Datos y Machine Learning
+10,240,True,7.09,Horatio Cowterd,29,Quilmes,Data Science para No Científicos
+1,151,True,5.32,Karim Simanek,31,Lanús,Introducción al Análisis de Datos con Excel
+4,854,True,5.18,Kimmy Refford,28,Avellaneda,Python para Análisis de Datos
+1,801,True,5.92,Michaeline Waddie,35,Hurlingham,Introducción al Análisis de Datos con Excel
+9,549,True,5.87,Chrotoem Dahlbom,27,Morón,Análisis Predictivo y Modelado Estadístico
+3,663,True,6.32,Waneta Ungerecht,40,José C. Paz,Estadística para Análisis de Datos
+3,553,True,5.68,Alberto Yglesias,35,Banfield,Estadística para Análisis de Datos
+1,191,True,3.51,Cindy Reddick,26,Banfield,Introducción al Análisis de Datos con Excel
+6,546,True,6.42,York Etherson,28,La Plata,Minería de Datos y Machine Learning
+6,496,True,6.24,Bertina Hammand,41,Ituzaingó,Minería de Datos y Machine Learning
+8,708,True,6.24,Collete Rubberts,32,Morón,Big Data y Procesamiento de Datos
+9,89,True,4.62,Isabella Sends,42,Avellaneda,Análisis Predictivo y Modelado Estadístico
+8,588,True,6.11,Blondelle Gammack,34,Lomas de Zamora,Big Data y Procesamiento de Datos
+8,8,True,4.13,Randie Brigge,35,José C. Paz,Big Data y Procesamiento de Datos
+4,284,True,4.66,Lorettalorna Brigg,32,Esteban Echeverría,Python para Análisis de Datos
+9,669,True,5.68,Lou Mattedi,34,Cañuelas,Análisis Predictivo y Modelado Estadístico
+4,784,True,8.08,Michel Mc Ilory,34,Adrogué,Python para Análisis de Datos
+2,642,True,7.42,Mart Eckley,41,San Miguel,Visualización de Datos con Power BI
+9,99,True,5.33,Levon Jimeno,31,Ezeiza,Análisis Predictivo y Modelado Estadístico
+1,461,True,5.56,Nelle Lygo,39,Castro Barros,Introducción al Análisis de Datos con Excel
+10,400,True,4.71,Victoir MacClinton,32,Esteban Echeverría,Data Science para No Científicos
+5,255,True,6.47,Ysabel Comfort,30,Quilmes,Análisis de Datos con R
+4,324,True,3.11,Tammie Custance,22,Berisso,Python para Análisis de Datos
+2,62,True,6.06,Salem Healeas,29,Merlo,Visualización de Datos con Power BI
+3,393,True,8.18,Wiley Wadeson,42,San Miguel,Estadística para Análisis de Datos
+2,952,True,5.51,Barny Campsall,36,Esteban Echeverría,Visualización de Datos con Power BI
+3,443,True,5.8,Mychal Garmans,34,Moreno,Estadística para Análisis de Datos
+8,718,True,4.91,Lewie Medd,29,Tigre,Big Data y Procesamiento de Datos
+1,311,True,5.82,Trish Romagosa,31,Quilmes,Introducción al Análisis de Datos con Excel
+10,820,True,3.06,Gregorio Donisthorpe,31,José C. Paz,Data Science para No Científicos
+1,781,False,4.23,Jacquelin Barcke,32,Ensenada,Introducción al Análisis de Datos con Excel
+6,876,True,6.1,Rivalee Colton,34,Tigre,Minería de Datos y Machine Learning
+3,263,False,5.98,Donna Vinter,33,Quilmes,Estadística para Análisis de Datos
+7,277,True,3.42,Rosco Crossingham,27,Quilmes,Análisis de Datos en SQL
+4,714,True,4.08,Neil Fuge,25,Merlo,Python para Análisis de Datos
+3,773,False,7.85,Mel Briat,38,Pilar,Estadística para Análisis de Datos
+3,743,True,8.46,Lydia Tupling,36,Moreno,Estadística para Análisis de Datos
+3,463,True,5.35,Devonne McDermott-Row,33,Monte,Estadística para Análisis de Datos
+4,984,False,6.83,Glenine Werrilow,33,Berazategui,Python para Análisis de Datos
+8,288,True,4.64,Hope Sexton,30,Ensenada,Big Data y Procesamiento de Datos
+3,493,True,6.62,Padraic McCrachen,31,Pilar,Estadística para Análisis de Datos
+8,428,True,4.4,Reinwald Urion,31,Escobar,Big Data y Procesamiento de Datos
+5,985,True,8.15,Nevins Klossek,33,Cañuelas,Análisis de Datos con R
+8,258,True,3.08,Arleyne Jiroudek,37,Punta Lara,Big Data y Procesamiento de Datos
+7,337,True,7.93,Bartholomeo Dunk,31,Avellaneda,Análisis de Datos en SQL
+5,475,True,5.37,Patrizio Jakab,32,Berazategui,Análisis de Datos con R
+2,662,True,7.62,Isaac Gilchrist,32,Monte,Visualización de Datos con Power BI
+7,37,True,7.26,Ardeen Cissell,38,Cañuelas,Análisis de Datos en SQL
+3,643,True,7.55,Nickie Canty,39,Banfield,Estadística para Análisis de Datos
+9,579,True,7.11,Fair McShane,31,Pilar,Análisis Predictivo y Modelado Estadístico
+8,368,True,,Brent Prewer,38,Esteban Echeverría,Big Data y Procesamiento de Datos
+4,204,True,5.45,Mattie Seaking,28,Ensenada,Python para Análisis de Datos
+6,316,True,5.04,Bartie Teresia,26,La Plata,Minería de Datos y Machine Learning
+7,637,True,7.05,Meryl Harries,33,Moreno,Análisis de Datos en SQL
+2,612,True,4.94,Leland MacGarrity,39,Lomas de Zamora,Visualización de Datos con Power BI
+7,967,True,6.4,Karoly Lacoste,36,Lomas de Zamora,Análisis de Datos en SQL
+3,833,False,5.79,Dedra Pride,36,Adrogué,Estadística para Análisis de Datos
+9,439,True,4.41,Delano Flaune,35,Ituzaingó,Análisis Predictivo y Modelado Estadístico
+7,107,False,6.21,Bernadine Velti,28,Hurlingham,Análisis de Datos en SQL
+9,159,True,8.04,Gaultiero Dennert,36,Cañuelas,Análisis Predictivo y Modelado Estadístico
+2,652,True,2.92,Gaven Brevitt,38,Moreno,Visualización de Datos con Power BI
+4,334,True,6.3,Chrisse Bruneau,31,Avellaneda,Python para Análisis de Datos
+2,292,True,6.92,Melisenda Meikle,32,Escobar,Visualización de Datos con Power BI
+8,758,True,7.09,Drugi Odegaard,38,La Matanza,Big Data y Procesamiento de Datos
+5,775,True,5.37,Cybil Fidilis,28,Banfield,Análisis de Datos con R
+10,260,False,7.25,Kevin Alekhov,30,La Plata,Data Science para No Científicos
+6,96,True,6.03,Jere Titcombe,33,Esteban Echeverría,Minería de Datos y Machine Learning
+2,912,False,4.04,Roman Rentalll,38,Lomas de Zamora,Visualización de Datos con Power BI
+4,564,True,3.45,Griff Barthrup,42,La Matanza,Python para Análisis de Datos
+2,312,True,6.94,Cassandra Jefferies,36,Banfield,Visualización de Datos con Power BI
+1,431,True,6.41,Carley Buddell,36,Tigre,Introducción al Análisis de Datos con Excel
+9,679,True,4.96,Michele Botwood,36,Escobar,Análisis Predictivo y Modelado Estadístico
+8,88,True,6.3,Catherine Vivians,27,Ensenada,Big Data y Procesamiento de Datos
+7,927,False,6.84,Maegan Siman,36,Moreno,Análisis de Datos en SQL
+9,969,True,7.85,Mario Caplan,30,Vicente López,Análisis Predictivo y Modelado Estadístico
+2,622,True,3.86,Edmund Baudic,34,Lanús,Visualización de Datos con Power BI
+8,528,True,5.63,Kalvin Chessman,36,La Plata,Big Data y Procesamiento de Datos
+7,827,True,6.11,Aloin Sooley,33,Tres de Febrero,Análisis de Datos en SQL
+2,692,False,4.54,Gertie Victor,34,Berisso,Visualización de Datos con Power BI
+4,644,True,8.3,Tod Windross,43,Moreno,Python para Análisis de Datos
+4,634,True,8.81,Sherwood Sympson,29,Berazategui,Python para Análisis de Datos
+2,92,True,5.33,Sammy Bussell,34,Punta Lara,Visualización de Datos con Power BI
+1,731,True,6.48,Udall Cripwell,38,Punta Lara,Introducción al Análisis de Datos con Excel
+7,977,True,6.76,Hatty MacCumiskey,42,Ezeiza,Análisis de Datos en SQL
+1,331,True,4.94,Enrichetta Guillem,39,Morovín,Introducción al Análisis de Datos con Excel
+4,794,True,4.3,Renie Zouch,29,La Matanza,Python para Análisis de Datos
+6,386,True,8.91,Gerhard Duesbury,34,Escobar,Minería de Datos y Machine Learning
+3,273,True,7.75,Hadrian Basezzi,37,Monte,Estadística para Análisis de Datos
+6,746,True,6.86,Fernanda Baversor,35,San Fernando,Minería de Datos y Machine Learning
+5,5,True,6.23,Hedda Sutherby,38,Berazategui,Análisis de Datos con R
+3,923,True,7.19,Bettine Bleas,26,Marcos Paz,Estadística para Análisis de Datos
+2,152,True,7.61,Freddi Dunbobin,33,San Fernando,Visualización de Datos con Power BI
+10,450,True,3.68,Eduardo Muscat,39,Morón,Data Science para No Científicos
+2,962,True,4.43,Noelyn Learoyde,36,Berazategui,Visualización de Datos con Power BI
+2,992,True,5.5,Melamie Fforde,26,Avellaneda,Visualización de Datos con Power BI
+3,813,True,3.93,Deni Lailey,35,Florencio Varela,Estadística para Análisis de Datos
+1,411,True,7.26,Wendie Bartol,29,Morón,Introducción al Análisis de Datos con Excel
+5,415,True,5.53,Stanford Josovitz,36,Escobar,Análisis de Datos con R
+5,245,False,4.31,Miltie Phlippi,37,Marcos Paz,Análisis de Datos con R
+1,641,True,4.18,Nikola Cluely,30,San Isidro,Introducción al Análisis de Datos con Excel
+4,864,True,4.8,Garvey Almak,37,Marcos Paz,Python para Análisis de Datos
+6,146,True,5.22,Noland McSporrin,29,Morón,Minería de Datos y Machine Learning
+6,766,True,7.26,Dolley Poile,36,La Plata,Minería de Datos y Machine Learning
+6,36,True,5.68,Wanda Hankard,38,Punta Lara,Minería de Datos y Machine Learning
+3,793,True,7.36,Dacy Cretney,30,Castro Barros,Estadística para Análisis de Datos
+5,565,True,3.7,Olivia Cleghorn,38,Lomas de Zamora,Análisis de Datos con R
+4,214,True,4.07,Dorthea Tregea,33,Adrogué,Python para Análisis de Datos
+7,917,True,4.6,Ashli Sommerlin,29,General Rodríguez,Análisis de Datos en SQL
+2,502,True,6.99,Nap Jordanson,27,Esteban Echeverría,Visualización de Datos con Power BI
+6,976,True,3.45,Kakalina Boichat,28,Tigre,Minería de Datos y Machine Learning
+9,249,True,6.42,Base Pietrusiak,29,San Isidro,Análisis Predictivo y Modelado Estadístico
+7,197,True,5.8,Gearard Moggie,27,Pilar,Análisis de Datos en SQL
+6,266,True,6.87,Ethyl Shayler,30,Ensenada,Minería de Datos y Machine Learning
+5,765,True,5.72,Margy Forsdicke,26,Hurlingham,Análisis de Datos con R
+5,615,True,8.65,Ferdinande Revitt,26,Florencio Varela,Análisis de Datos con R
+4,524,True,5.43,Alma Faley,36,Hurlingham,Python para Análisis de Datos
+9,819,True,6.93,Sibylle Mauro,27,La Plata,Análisis Predictivo y Modelado Estadístico
+7,697,True,6.29,Bertha Heinzler,38,Esteban Echeverría,Análisis de Datos en SQL
+1,751,True,6.16,Tabatha Giggs,36,Malvinas Argentinas,Introducción al Análisis de Datos con Excel
+1,401,True,3.69,Sada Gann,38,Castro Barros,Introducción al Análisis de Datos con Excel
+9,199,True,4.1,Gregoire Rowena,29,Castro Barros,Análisis Predictivo y Modelado Estadístico
+2,142,True,7.01,Ashia Le Fleming,42,La Plata,Visualización de Datos con Power BI
+4,674,True,5.92,Ellyn Pevreal,41,Pilar,Python para Análisis de Datos
+7,357,True,3.87,Biddie Kyteley,29,General Rodríguez,Análisis de Datos en SQL
+3,533,True,8.28,Chere De Stoop,33,Punta Lara,Estadística para Análisis de Datos
+7,777,True,4.83,Sheffield Shelsher,35,Tigre,Análisis de Datos en SQL
+5,205,True,6.41,Kippy Luard,27,Tigre,Análisis de Datos con R
+2,52,True,6.54,Iona Purches,31,Hurlingham,Visualización de Datos con Power BI
+5,735,True,5.87,Grethel Gaspard,38,Cañuelas,Análisis de Datos con R
+6,586,True,7.53,Lucian Shirt,34,Ensenada,Minería de Datos y Machine Learning
+4,134,True,5.96,Englebert Bethell,47,Lanús,Python para Análisis de Datos
+2,272,True,8.64,Christalle Dixon,45,Punta Lara,Visualización de Datos con Power BI
+7,947,True,4.67,Lilla Kneafsey,31,Monte,Análisis de Datos en SQL
+6,426,True,4.71,Vlad Coonihan,29,La Plata,Minería de Datos y Machine Learning
+1,251,True,5.91,Hubey Janoschek,30,Tigre,Introducción al Análisis de Datos con Excel
+5,655,True,7.81,Sky Parlott,37,Moreno,Análisis de Datos con R
+5,675,True,6.51,Berne Elcoux,35,San Isidro,Análisis de Datos con R
+7,747,True,4.65,Malcolm Vasenin,25,Escobar,Análisis de Datos en SQL
+1,981,True,7.96,Raynard Wernham,33,Lomas de Zamora,Introducción al Análisis de Datos con Excel
+10,360,True,8.12,Steffie Harrod,29,Avellaneda,Data Science para No Científicos
+6,576,True,6.88,Sheree Vakhrushev,32,José C. Paz,Minería de Datos y Machine Learning
+9,309,True,6.59,Rickey Hillaby,20,Merlo,Análisis Predictivo y Modelado Estadístico
+2,712,True,6.99,Petr Hullah,36,Morón,Visualización de Datos con Power BI
+5,945,True,7.09,Tova Dalling,31,Punta Lara,Análisis de Datos con R
+5,455,True,6.07,Beatrix Raigatt,36,San Martín,Análisis de Datos con R
+4,964,True,6.87,Sullivan Arpin,35,General Rodríguez,Python para Análisis de Datos
+8,648,True,4.88,Imogen Toderini,40,Ezeiza,Big Data y Procesamiento de Datos
+4,884,True,6.65,Grantham Climson,27,Vicente López,Python para Análisis de Datos
+9,79,True,4.75,Mack Tomenson,28,Avellaneda,Análisis Predictivo y Modelado Estadístico
+5,445,True,6.0,Izabel Dunphy,35,Quilmes,Análisis de Datos con R
+10,600,True,8.02,Marlane Rabbitt,33,Morón,Data Science para No Científicos
+3,143,True,4.72,Melba Skowcraft,33,Malvinas Argentinas,Estadística para Análisis de Datos
+3,133,True,4.98,Chic Janak,39,La Plata,Estadística para Análisis de Datos
+7,457,True,8.28,Larisa Mole,42,Tres de Febrero,Análisis de Datos en SQL
+1,261,True,3.42,Angy Lailey,33,José C. Paz,Introducción al Análisis de Datos con Excel
+5,535,True,9.85,Julio Radenhurst,35,Pilar,Análisis de Datos con R
+7,737,True,7.65,Alberta Tuson,36,La Plata,Análisis de Datos en SQL
+2,772,True,5.09,Anne Gadson,35,Lomas de Zamora,Visualización de Datos con Power BI
+5,715,True,4.13,Mace Calverley,35,Avellaneda,Análisis de Datos con R
+9,559,True,3.74,Lanie Denisot,40,Hurlingham,Análisis Predictivo y Modelado Estadístico
+3,703,True,5.02,Perrine Dixcee,41,Morón,Estadística para Análisis de Datos
+6,346,True,7.04,Malva Cremer,35,Vicente López,Minería de Datos y Machine Learning
+7,77,False,4.57,Minnaminnie Meller,34,San Isidro,Análisis de Datos en SQL
+10,960,True,7.89,Oriana Walcar,40,San Miguel,Data Science para No Científicos
+8,418,True,5.3,Jacquetta Degli Antoni,34,Pilar,Big Data y Procesamiento de Datos
+9,539,True,3.51,Karole Haverty,41,Vicente López,Análisis Predictivo y Modelado Estadístico
+4,654,True,4.15,Alwin Dach,35,San Isidro,Python para Análisis de Datos
+1,601,True,4.5,Roxana Guntrip,38,Monte,Introducción al Análisis de Datos con Excel
+3,93,True,7.99,Stuart Goldsworthy,37,San Martín,Estadística para Análisis de Datos
+2,932,True,4.59,Dora Surgen,31,San Isidro,Visualización de Datos con Power BI
+9,929,True,5.77,Giacobo Minghella,38,Pilar,Análisis Predictivo y Modelado Estadístico
+2,542,True,6.01,Dulcine Brandt,42,Punta Lara,Visualización de Datos con Power BI
+5,925,True,3.95,Orsa De Beauchamp,26,Escobar,Análisis de Datos con R
+7,67,False,7.99,Scot Planke,39,La Matanza,Análisis de Datos en SQL
+10,680,True,3.93,Malva Huddles,31,Lomas de Zamora,Data Science para No Científicos
+4,734,True,6.66,Tuesday Biskupski,48,General Rodríguez,Python para Análisis de Datos
+8,618,True,7.56,Abbe Adds,33,Malvinas Argentinas,Big Data y Procesamiento de Datos
+3,193,True,4.68,Arvie Allain,31,Berisso,Estadística para Análisis de Datos
+7,817,True,7.5,Jessica Marshal,30,Berisso,Análisis de Datos en SQL
+7,57,True,3.63,Minetta Agneau,33,General Rodríguez,Análisis de Datos en SQL
+8,438,True,7.18,Bonnee Ibbott,23,Avellaneda,Big Data y Procesamiento de Datos
+2,242,True,6.35,Chelsey Redford,37,Ezeiza,Visualización de Datos con Power BI
+4,264,True,5.9,Keelby Gandley,37,Morón,Python para Análisis de Datos
+1,421,False,6.4,Timofei Grotty,34,Ensenada,Introducción al Análisis de Datos con Excel
+3,53,True,7.57,Adolphus Grishelyov,25,Banfield,Estadística para Análisis de Datos
+7,617,True,4.28,Dona Bunford,31,José C. Paz,Análisis de Datos en SQL
+5,845,True,4.52,Enriqueta Risman,32,Avellaneda,Análisis de Datos con R
+4,614,True,4.81,Eimile Killingsworth,39,Marcos Paz,Python para Análisis de Datos
+1,61,True,6.42,Alasteir Tallowin,29,San Miguel,Introducción al Análisis de Datos con Excel
+1,371,True,7.72,Natalee McKerrow,25,San Martín,Introducción al Análisis de Datos con Excel
+6,646,True,6.86,Ana Binnes,38,Hurlingham,Minería de Datos y Machine Learning
+5,375,True,8.56,Willabella Giurio,36,Escobar,Análisis de Datos con R
+5,555,True,7.36,Vilhelmina Scoffins,25,Lanús,Análisis de Datos con R
+4,164,True,5.11,Bartie Pallent,33,Florencio Varela,Python para Análisis de Datos
+7,897,True,6.88,Fabian Santo,31,Ensenada,Análisis de Datos en SQL
+3,183,True,6.89,Janek Broadbear,40,Quilmes,Estadística para Análisis de Datos
+4,694,True,8.51,Sibylla Pearmain,30,Tres de Febrero,Python para Análisis de Datos
+3,423,True,6.6,Shelton Stancer,41,Florencio Varela,Estadística para Análisis de Datos
+7,377,True,6.92,Trip Hamson,24,La Plata,Análisis de Datos en SQL
+1,451,True,7.0,Asa Self,31,Vicente López,Introducción al Análisis de Datos con Excel
+10,520,True,6.15,Kathi Debenham,32,Tres de Febrero,Data Science para No Científicos
+6,786,True,2.93,Daisi Derkes,39,Marcos Paz,Minería de Datos y Machine Learning
+3,803,True,6.97,Erinn Ghent,38,Merlo,Estadística para Análisis de Datos
+1,91,True,8.95,Emyle Lambin,30,Avellaneda,Introducción al Análisis de Datos con Excel
+1,671,True,6.56,Ginnie Gerrit,36,Malvinas Argentinas,Introducción al Análisis de Datos con Excel
+7,497,True,6.7,Early Merrigan,36,Hurlingham,Análisis de Datos en SQL
+2,882,True,6.23,Eula Jakeman,33,General Rodríguez,Visualización de Datos con Power BI
+6,906,True,8.92,Leon Odom,34,San Isidro,Minería de Datos y Machine Learning
+7,657,True,5.22,Ardelis Tenaunt,38,Vicente López,Análisis de Datos en SQL
+2,492,True,3.58,Stacie Oldridge,36,Moreno,Visualización de Datos con Power BI
+5,185,True,6.62,Terza Eastwell,30,Marcos Paz,Análisis de Datos con R
+10,120,True,3.47,Godard Sarch,35,Berazategui,Data Science para No Científicos
+9,699,True,6.11,Martha Spendlove,37,Ituzaingó,Análisis Predictivo y Modelado Estadístico
+6,156,True,5.62,Dierdre Robic,41,Merlo,Minería de Datos y Machine Learning
+6,416,True,6.71,Laurianne Clemendet,39,Quilmes,Minería de Datos y Machine Learning
+2,132,True,5.81,Sibylle Vineall,32,Ezeiza,Visualización de Datos con Power BI
+10,200,True,5.62,Flossi O' Meara,35,Quilmes,Data Science para No Científicos
+4,544,True,9.9,Phyllida Riccione,41,Avellaneda,Python para Análisis de Datos
+2,532,True,6.29,Nathaniel Sterry,32,La Plata,Visualización de Datos con Power BI
+8,278,True,6.18,Kerrie Kinig,35,Tres de Febrero,Big Data y Procesamiento de Datos
+1,491,True,6.03,Ynez Fellows,31,General Rodríguez,Introducción al Análisis de Datos con Excel
+3,693,True,6.35,Mikael Pitrollo,39,La Matanza,Estadística para Análisis de Datos
+8,608,True,6.29,Wilmar Fountaine,33,Adrogué,Big Data y Procesamiento de Datos
+1,851,True,5.72,Wilma Osler,39,Lanús,Introducción al Análisis de Datos con Excel
+2,552,True,6.84,Nikki Olwen,24,Esteban Echeverría,Visualización de Datos con Power BI
+3,453,True,6.73,Massimiliano Hearnes,42,Ezeiza,Estadística para Análisis de Datos
+3,903,True,7.55,Penrod Deaves,27,San Fernando,Estadística para Análisis de Datos
+3,673,False,5.3,Galen Moggan,32,Ezeiza,Estadística para Análisis de Datos
+4,34,True,7.92,Marcelle Dawes,29,Avellaneda,Python para Análisis de Datos
+1,31,True,7.38,Leonid Gavahan,41,Moreno,Introducción al Análisis de Datos con Excel
+6,966,True,8.36,Mirella Cahn,33,La Plata,Minería de Datos y Machine Learning
+1,561,True,5.52,Patrizius McRonald,35,Merlo,Introducción al Análisis de Datos con Excel
+2,412,True,1.77,Sascha Langton,30,Monte,Visualización de Datos con Power BI
+1,721,True,4.67,Elizabeth Tumbelty,31,Punta Lara,Introducción al Análisis de Datos con Excel
+10,170,True,4.51,Zeke Adamkiewicz,37,Punta Lara,Data Science para No Científicos
+1,571,True,7.84,Krystle McKeggie,30,San Miguel,Introducción al Análisis de Datos con Excel
+4,124,True,6.37,Rance Brouard,32,San Martín,Python para Análisis de Datos
+6,946,True,3.82,Ora Thornewell,36,Tres de Febrero,Minería de Datos y Machine Learning
+4,894,True,6.85,Kit Lomasna,34,Marcos Paz,Python para Análisis de Datos
+6,336,True,9.16,Terrijo Heasley,30,General Rodríguez,Minería de Datos y Machine Learning
+2,742,True,6.85,Gloriane Munson,27,Malvinas Argentinas,Visualización de Datos con Power BI
+4,434,True,7.2,Rodge Dunkley,30,San Isidro,Python para Análisis de Datos
+3,403,True,5.61,Micki Colisbe,42,Monte,Estadística para Análisis de Datos
+8,968,True,4.44,Sam Kummerlowe,33,Tres de Febrero,Big Data y Procesamiento de Datos
+4,664,True,3.4,Belinda Down,35,Avellaneda,Python para Análisis de Datos
+3,173,True,7.45,Dotty Mattusov,33,Moreno,Estadística para Análisis de Datos
+10,640,True,7.16,Tulley MacPake,39,Lanús,Data Science para No Científicos
+9,339,True,7.01,Ralf Largent,35,General Rodríguez,Análisis Predictivo y Modelado Estadístico
+4,574,True,4.45,Barrie Ouldred,36,Merlo,Python para Análisis de Datos
+3,873,True,4.38,Jeno Perrinchief,39,Morovín,Estadística para Análisis de Datos
+3,883,True,7.31,Judah Cakebread,30,San Miguel,Estadística para Análisis de Datos
+3,583,True,3.48,Minnie Blowin,37,Banfield,Estadística para Análisis de Datos
+7,307,True,6.2,Jabez Jouannin,29,Escobar,Análisis de Datos en SQL
+1,501,True,6.27,Kenton Giraldon,31,Cañuelas,Introducción al Análisis de Datos con Excel
+6,86,True,6.58,Brigitta Lahiff,29,Ezeiza,Minería de Datos y Machine Learning
+5,315,True,5.31,Merci Charnock,36,José C. Paz,Análisis de Datos con R
+3,483,True,3.77,Tye Cronk,32,Avellaneda,Estadística para Análisis de Datos
+10,230,True,5.34,Deonne Tully,35,Escobar,Data Science para No Científicos
+6,826,True,5.96,Charissa Brentnall,32,Avellaneda,Minería de Datos y Machine Learning
+7,217,True,8.11,Jareb Chazerand,31,Tres de Febrero,Análisis de Datos en SQL
+1,351,True,6.52,Vikki Mishow,35,San Fernando,Introducción al Análisis de Datos con Excel
+1,201,True,5.85,Briny Upcraft,24,Tres de Febrero,Introducción al Análisis de Datos con Excel
+3,503,True,5.9,Dalia Waddam,28,La Matanza,Estadística para Análisis de Datos
+1,921,True,3.81,Devina Gilkison,34,Quilmes,Introducción al Análisis de Datos con Excel
+7,577,True,6.55,Errick Ledbury,34,La Plata,Análisis de Datos en SQL
+6,466,True,4.42,Gerta Limbourne,32,San Fernando,Minería de Datos y Machine Learning
+4,944,True,5.11,Alleen Domelaw,38,Morón,Python para Análisis de Datos
+7,937,True,4.12,Mead Grew,27,Ensenada,Análisis de Datos en SQL
+8,768,True,5.26,Hector McRoberts,41,General Rodríguez,Big Data y Procesamiento de Datos
+10,290,True,7.59,Traver Rumens,31,Berisso,Data Science para No Científicos
+8,448,True,5.08,Ebba Ravelus,37,La Plata,Big Data y Procesamiento de Datos
+4,624,True,4.82,Darcee McTear,31,Malvinas Argentinas,Python para Análisis de Datos
+7,167,True,6.43,Jacinta Gabits,40,Quilmes,Análisis de Datos en SQL
+7,527,False,5.67,Ysabel Tall,32,Quilmes,Análisis de Datos en SQL
+5,835,True,5.57,Carl Adlard,29,Esteban Echeverría,Análisis de Datos con R
+7,887,True,5.39,Tamiko Vamplers,33,Adrogué,Análisis de Datos en SQL
+1,481,True,5.79,Nessi Dumbarton,36,Pilar,Introducción al Análisis de Datos con Excel
+7,437,False,5.55,Mirna Soar,37,San Isidro,Análisis de Datos en SQL
+1,901,True,5.41,Harwell Sorbey,41,Vicente López,Introducción al Análisis de Datos con Excel
+7,317,True,5.09,Smitty Stocky,28,Castro Barros,Análisis de Datos en SQL
+3,623,True,7.59,Markos Dellenbrook,32,Merlo,Estadística para Análisis de Datos
+10,460,True,4.58,Raquel Beane,41,San Martín,Data Science para No Científicos
+7,707,True,4.45,Boniface Hufton,39,Berisso,Análisis de Datos en SQL
+9,689,True,6.87,Melania Pendry,35,Monte,Análisis Predictivo y Modelado Estadístico
+10,570,True,6.94,Ynez Rennie,31,Berazategui,Data Science para No Científicos
+8,808,True,6.28,Maryl Easey,35,Avellaneda,Big Data y Procesamiento de Datos
+9,659,True,5.77,Lisetta Jalland,32,Adrogué,Análisis Predictivo y Modelado Estadístico
+5,905,True,6.34,Ches Reaney,25,Punta Lara,Análisis de Datos con R
+10,550,True,5.97,Elli Lyosik,36,Tres de Febrero,Data Science para No Científicos
+4,844,True,5.56,Ailbert Pedlingham,41,Marcos Paz,Python para Análisis de Datos
+6,246,False,3.02,Cherice Stuchbury,30,San Miguel,Minería de Datos y Machine Learning
+3,943,True,3.12,Federico Stirling,32,General Rodríguez,Estadística para Análisis de Datos
+7,447,True,6.45,Genia Longbottom,37,Hurlingham,Análisis de Datos en SQL
+6,726,True,4.91,Cristy Salzburg,39,Pilar,Minería de Datos y Machine Learning
+8,478,True,7.2,Taddeo OIlier,36,Moreno,Big Data y Procesamiento de Datos
+7,567,True,5.76,Desmund Roelvink,35,Morón,Análisis de Datos en SQL
+2,902,True,6.58,Cathleen Latan,28,Ezeiza,Visualización de Datos con Power BI
+7,517,True,2.58,Hale Iddins,37,Pilar,Análisis de Datos en SQL
+10,710,True,5.69,Kati Chalfant,31,Berazategui,Data Science para No Científicos
+2,522,True,5.31,Robbie Foote,36,Avellaneda,Visualización de Datos con Power BI
+7,677,True,8.23,Wittie Deem,33,La Plata,Análisis de Datos en SQL
+10,140,True,5.89,Domingo Drew,34,General Rodríguez,Data Science para No Científicos
+10,90,True,5.84,April Duddan,33,Merlo,Data Science para No Científicos
+3,253,True,5.01,Betteann Kift,32,San Isidro,Estadística para Análisis de Datos
+2,752,False,3.69,Salomone McElrea,32,San Isidro,Visualización de Datos con Power BI
+1,691,True,6.6,Dore MacKey,36,Moreno,Introducción al Análisis de Datos con Excel
+9,919,True,6.29,Granny Geerling,47,Adrogué,Análisis Predictivo y Modelado Estadístico
+10,700,True,8.78,Friederike Eilhermann,33,Cañuelas,Data Science para No Científicos
+5,325,True,5.27,Evangelia Thundercliffe,37,Esteban Echeverría,Análisis de Datos con R
+1,931,True,2.7,Theodore Alexandersson,42,Ezeiza,Introducción al Análisis de Datos con Excel
+2,382,True,5.27,Normie Hoodlass,29,La Matanza,Visualización de Datos con Power BI
+9,529,True,5.89,Tony Kordas,32,Moreno,Análisis Predictivo y Modelado Estadístico
+10,770,True,7.52,Bentley Akam,36,San Martín,Data Science para No Científicos
+8,318,False,6.55,Arlene Cottham,34,Cañuelas,Big Data y Procesamiento de Datos
+8,848,True,4.93,Violette Beedle,31,Malvinas Argentinas,Big Data y Procesamiento de Datos
+6,846,True,6.48,Jerry Lochrie,34,Ensenada,Minería de Datos y Machine Learning
+2,122,True,3.59,Kelbee Pakeman,32,San Miguel,Visualización de Datos con Power BI
+9,979,True,6.41,Port Gerger,36,Quilmes,Análisis Predictivo y Modelado Estadístico
+10,500,True,6.13,Jerri Honeywood,42,Ituzaingó,Data Science para No Científicos
+6,16,True,6.8,Gates Tamblyn,37,Cañuelas,Minería de Datos y Machine Learning
+7,237,True,5.49,Amabelle Dunstall,34,La Matanza,Análisis de Datos en SQL
+6,796,True,7.25,Linus Grayson,35,Escobar,Minería de Datos y Machine Learning
+9,409,False,6.39,Mellie Jose,38,La Plata,Análisis Predictivo y Modelado Estadístico
+10,810,True,5.98,Manda Milbourn,37,San Fernando,Data Science para No Científicos
+10,800,True,3.08,Morie Manby,37,Ezeiza,Data Science para No Científicos
+6,886,True,7.13,Maxine Shewon,34,Ensenada,Minería de Datos y Machine Learning
+1,1,True,5.49,Joane Dorsey,42,Banfield,Introducción al Análisis de Datos con Excel
+6,286,False,7.45,Hugo Nowill,34,General Rodríguez,Minería de Datos y Machine Learning
+1,271,True,5.78,Suzann Weatherill,39,San Miguel,Introducción al Análisis de Datos con Excel
+5,935,True,8.56,Sybille Crowder,37,Quilmes,Análisis de Datos con R
+1,391,False,5.34,Nisse Serjeantson,36,José C. Paz,Introducción al Análisis de Datos con Excel
+5,995,False,8.87,Meggi Bussey,30,La Plata,Análisis de Datos con R
+10,920,True,6.11,Chico Buesnel,42,La Plata,Data Science para No Científicos
+6,216,True,5.5,Nicolette MacCafferky,30,Avellaneda,Minería de Datos y Machine Learning
+4,904,False,6.63,Gail Ions,34,Avellaneda,Python para Análisis de Datos
+7,187,True,5.57,Blinni Ionnidis,27,General Rodríguez,Análisis de Datos en SQL
+5,805,True,8.94,Bridget Dolan,37,Ensenada,Análisis de Datos con R
+9,519,True,8.45,Kerri Stayt,33,Esteban Echeverría,Análisis Predictivo y Modelado Estadístico
+5,235,True,4.24,Madlen Passman,39,Pilar,Análisis de Datos con R
+2,202,True,5.45,Elysia Hallwell,29,Ezeiza,Visualización de Datos con Power BI
+8,328,True,7.39,Claudian Eccles,36,San Fernando,Big Data y Procesamiento de Datos
+4,474,True,8.04,Seka Jeannin,36,La Plata,Python para Análisis de Datos
+1,941,True,3.42,Noni Hawkridge,35,Lomas de Zamora,Introducción al Análisis de Datos con Excel
+1,581,True,4.95,Horatia Klainer,30,Lanús,Introducción al Análisis de Datos con Excel
+10,930,True,6.61,Mirella Flahy,38,José C. Paz,Data Science para No Científicos
+9,749,True,8.88,Cathlene Mapledoram,29,Quilmes,Análisis Predictivo y Modelado Estadístico
+3,433,True,6.92,Hamel Feye,29,Malvinas Argentinas,Estadística para Análisis de Datos
+4,584,True,4.77,Andra Pilmer,32,Monte,Python para Análisis de Datos
+2,402,True,6.82,Boycie Carnier,41,Moreno,Visualización de Datos con Power BI
+3,573,True,3.85,Kacie Vogele,31,La Plata,Estadística para Análisis de Datos
+5,75,True,5.67,Fedora Hursey,39,San Martín,Análisis de Datos con R
+9,269,True,4.97,Sansone Krol,38,Ituzaingó,Análisis Predictivo y Modelado Estadístico
+4,44,True,6.92,Minda Richings,35,Avellaneda,Python para Análisis de Datos
+1,771,True,6.58,Jaquith Jacobson,35,Moreno,Introducción al Análisis de Datos con Excel
+7,837,True,5.29,Elisha Baldwin,25,San Martín,Análisis de Datos en SQL
+1,611,True,3.99,Gillian Cockran,35,San Martín,Introducción al Análisis de Datos con Excel
+5,165,True,5.2,Ludovika Ivanchin,28,La Matanza,Análisis de Datos con R
+5,495,True,3.92,Joyan Orwin,26,Malvinas Argentinas,Análisis de Datos con R
+2,112,True,5.56,Noreen Lamonby,34,San Isidro,Visualización de Datos con Power BI
+2,172,True,8.72,Erhart Jeavons,41,Esteban Echeverría,Visualización de Datos con Power BI
+10,470,True,7.42,Jerry Spratley,26,Pilar,Data Science para No Científicos
+6,616,True,5.57,Jdavie Bambery,37,Punta Lara,Minería de Datos y Machine Learning
+6,606,True,4.96,Elisabet Crees,38,Banfield,Minería de Datos y Machine Learning
+4,174,True,6.58,Lynn Burburough,35,Cañuelas,Python para Análisis de Datos
+3,373,False,3.04,Dana Hardacre,34,Florencio Varela,Estadística para Análisis de Datos
+7,537,True,1.89,Lion Penwright,37,Quilmes,Análisis de Datos en SQL
+9,709,True,4.43,Rodi Senussi,33,Quilmes,Análisis Predictivo y Modelado Estadístico
+4,54,True,6.4,Abram Hillam,30,Quilmes,Python para Análisis de Datos
+8,798,True,3.16,Tull Pavese,36,La Matanza,Big Data y Procesamiento de Datos
+7,267,True,6.5,Conny Dyball,31,Avellaneda,Análisis de Datos en SQL
+9,739,True,5.03,Winny Strathe,29,San Martín,Análisis Predictivo y Modelado Estadístico
+8,828,True,6.58,Shandeigh Cassedy,29,San Martín,Big Data y Procesamiento de Datos
+4,834,True,4.54,Karna Panks,37,Merlo,Python para Análisis de Datos
+5,975,True,6.27,Issi Getty,29,Ezeiza,Análisis de Datos con R
+3,983,True,6.36,Jedidiah Crosfeld,30,Florencio Varela,Estadística para Análisis de Datos
+2,872,True,9.52,Leland Roj,27,Berazategui,Visualización de Datos con Power BI
+5,135,True,6.5,Lynnelle Hadrill,36,Quilmes,Análisis de Datos con R
+6,46,True,5.74,Austina Berwick,39,Adrogué,Minería de Datos y Machine Learning
+2,82,True,3.1,Madelle Munkley,37,Quilmes,Visualización de Datos con Power BI
+1,991,True,4.44,Shirlee Gaitskill,34,Lomas de Zamora,Introducción al Análisis de Datos con Excel
+5,35,False,4.36,Constantia Woodrup,32,San Fernando,Análisis de Datos con R
+5,635,False,8.29,Shirley Iston,30,San Martín,Análisis de Datos con R
+3,933,False,5.15,Kaye Testin,38,Tigre,Estadística para Análisis de Datos
+5,115,True,8.53,Chevalier Espadas,25,Banfield,Análisis de Datos con R
+10,300,True,4.53,Ada Lockier,32,General Rodríguez,Data Science para No Científicos
+4,724,True,6.29,Lavinia Hagyard,26,San Isidro,Python para Análisis de Datos
+9,589,True,6.6,Minnaminnie Laurenceau,23,Quilmes,Análisis Predictivo y Modelado Estadístico
+3,653,True,6.44,Tuck Parriss,34,Monte,Estadística para Análisis de Datos
+10,430,True,6.28,Buddy Dankersley,25,Moreno,Data Science para No Científicos
+7,647,True,5.32,Francklin Cardis,29,José C. Paz,Análisis de Datos en SQL
+5,725,True,6.07,Halsey Braine,35,San Miguel,Análisis de Datos con R
+2,192,False,6.22,Naomi Kesper,36,José C. Paz,Visualización de Datos con Power BI
+8,488,True,5.66,Rica Farnan,41,Ituzaingó,Big Data y Procesamiento de Datos
+8,358,False,6.84,Chadd Jaskowicz,48,La Plata,Big Data y Procesamiento de Datos
+3,323,True,5.88,Martin Shildrake,35,Berazategui,Estadística para Análisis de Datos
+10,620,True,5.71,Carline Parsell,34,La Matanza,Data Science para No Científicos
+9,109,True,5.84,Ilario Inchbald,34,San Isidro,Análisis Predictivo y Modelado Estadístico
+4,494,False,7.83,Murry Pedder,35,Castro Barros,Python para Análisis de Datos
+8,578,True,8.45,Rockie Huxham,39,San Miguel,Big Data y Procesamiento de Datos
+3,753,False,6.92,Cortney Brettoner,34,General Rodríguez,Estadística para Análisis de Datos
+8,38,True,4.29,Gusta Slaten,28,Moreno,Big Data y Procesamiento de Datos
+4,14,True,7.92,My Elsip,39,Tres de Febrero,Python para Análisis de Datos
+4,374,True,9.47,Minnie Hillam,35,José C. Paz,Python para Análisis de Datos
+5,225,True,6.31,Cirilo Macklam,31,Tigre,Análisis de Datos con R
+5,15,True,8.05,Des Fetherstan,34,La Matanza,Análisis de Datos con R
+10,270,True,6.24,Roma Byass,31,Monte,Data Science para No Científicos
+3,73,True,6.64,Jerome Letterese,30,Ituzaingó,Estadística para Análisis de Datos
+8,238,True,7.75,Carilyn O'Connel,34,La Plata,Big Data y Procesamiento de Datos
+6,566,False,8.25,Neile Becket,29,Banfield,Minería de Datos y Machine Learning
+5,825,True,6.29,Gallard Gambie,32,Quilmes,Análisis de Datos con R
+5,405,True,9.58,Lacie Doge,32,Lomas de Zamora,Análisis de Datos con R
+1,291,False,4.75,Goldi Arnowitz,28,San Miguel,Introducción al Análisis de Datos con Excel
+9,49,True,6.87,Cathe Lindeboom,33,Tres de Febrero,Análisis Predictivo y Modelado Estadístico
+4,354,True,3.68,Forrest Skitterel,32,Ezeiza,Python para Análisis de Datos
+6,306,True,6.44,Renell Bradane,31,Ezeiza,Minería de Datos y Machine Learning
+6,926,True,4.52,Rowen Hartas,24,Escobar,Minería de Datos y Machine Learning
+9,499,False,5.71,Kariotta Camps,31,Morovín,Análisis Predictivo y Modelado Estadístico
+6,206,True,4.94,Kaja O'Hallagan,26,Quilmes,Minería de Datos y Machine Learning
+1,651,True,8.09,Theresa Sussex,33,Moreno,Introducción al Análisis de Datos con Excel
+10,130,True,4.26,Janna Davidoff,37,Ituzaingó,Data Science para No Científicos
+8,468,True,4.08,Gayelord Tocknell,27,Merlo,Big Data y Procesamiento de Datos
+5,525,True,6.98,Marlowe Vannet,29,La Matanza,Análisis de Datos con R
+4,304,True,7.36,Jed Stobbie,33,La Plata,Python para Análisis de Datos
+2,512,True,5.83,Alvinia Fulep,36,Merlo,Visualización de Datos con Power BI
+4,154,True,7.84,William Cambling,37,Esteban Echeverría,Python para Análisis de Datos
+8,498,True,4.16,Elsy Taffe,30,Ensenada,Big Data y Procesamiento de Datos
+5,885,True,7.4,Abbey Decent,42,Avellaneda,Análisis de Datos con R
+9,809,True,8.16,Palmer Weatherley,41,Lomas de Zamora,Análisis Predictivo y Modelado Estadístico
+9,889,False,6.12,Bernarr Hayler,29,Quilmes,Análisis Predictivo y Modelado Estadístico
+9,489,True,4.32,Cathie Camell,21,Escobar,Análisis Predictivo y Modelado Estadístico
+5,195,True,7.78,Oliviero McGaraghan,27,Escobar,Análisis de Datos con R
+4,274,True,3.19,Liesa Valder,29,Moreno,Python para Análisis de Datos
+7,757,True,4.23,Aida Poley,45,San Martín,Análisis de Datos en SQL
+3,63,True,5.94,Marni Haggarty,42,Castro Barros,Estadística para Análisis de Datos
+5,305,True,5.59,Brett Kleinstern,32,San Fernando,Análisis de Datos con R
+5,745,True,6.75,Kermy Reyner,32,Merlo,Análisis de Datos con R
+4,384,True,5.46,Harlie Szymonwicz,35,Hurlingham,Python para Análisis de Datos
+1,761,True,3.75,Jeffrey Ruzicka,29,La Plata,Introducción al Análisis de Datos con Excel
+10,60,True,5.02,Merrill Jeffries,37,Pilar,Data Science para No Científicos
+4,74,True,5.73,Dalli Bamlett,28,General Rodríguez,Python para Análisis de Datos
+1,41,True,4.28,Lauren Rupp,37,Morón,Introducción al Análisis de Datos con Excel
+5,795,True,8.27,Pieter Dwelling,39,Florencio Varela,Análisis de Datos con R
+2,852,True,6.93,Gwyn Lovie,31,Berazategui,Visualización de Datos con Power BI
+8,168,True,6.83,Ulises Bentke,29,Morón,Big Data y Procesamiento de Datos
+3,413,True,6.05,Devon Billings,32,Adrogué,Estadística para Análisis de Datos
+8,298,True,6.47,Coleen Wotherspoon,35,Berazategui,Big Data y Procesamiento de Datos
+10,330,True,7.0,Mersey McKennan,30,San Isidro,Data Science para No Científicos
+3,953,True,6.55,Cal Kidd,29,Morovín,Estadística para Análisis de Datos
+4,194,True,5.64,Nester Caseley,40,Hurlingham,Python para Análisis de Datos
+8,818,True,5.0,Rowland Missington,39,Escobar,Big Data y Procesamiento de Datos
+6,816,True,7.25,Norri Shearer,27,La Plata,Minería de Datos y Machine Learning
+8,138,True,7.31,Derek Hizir,35,Morovín,Big Data y Procesamiento de Datos
+8,208,True,9.79,Ede Dust,27,Esteban Echeverría,Big Data y Procesamiento de Datos
+5,155,False,6.08,Sherwood Chasmor,34,Marcos Paz,Análisis de Datos con R
+6,56,False,4.54,Graig Kirvell,24,Monte,Minería de Datos y Machine Learning
+10,730,True,8.94,Virgie Benjefield,32,La Matanza,Data Science para No Científicos
+9,759,True,3.11,Maegan O'Driscoll,23,Marcos Paz,Análisis Predictivo y Modelado Estadístico
+7,487,True,7.95,Daisi Roark,34,Berisso,Análisis de Datos en SQL
+10,530,True,4.77,Raf Harnell,38,Escobar,Data Science para No Científicos
+3,353,True,5.55,Linus Parkes,33,Castro Barros,Estadística para Análisis de Datos
+9,779,True,5.4,Paxon Kerbey,27,Tres de Febrero,Análisis Predictivo y Modelado Estadístico
+5,285,True,6.6,Tedra Tilney,23,Avellaneda,Análisis de Datos con R
+2,562,True,6.2,Jamie Maestrini,37,Cañuelas,Visualización de Datos con Power BI
+10,250,True,6.9,Goldia Josuweit,36,Avellaneda,Data Science para No Científicos
+10,610,True,6.5,Adolpho Deare,37,Merlo,Data Science para No Científicos
+8,878,True,4.94,Andee Hillatt,38,Morovín,Big Data y Procesamiento de Datos
+3,103,True,4.08,Reuben Westphalen,30,La Plata,Estadística para Análisis de Datos
+7,797,True,,Becky Saffill,30,Hurlingham,Análisis de Datos en SQL
+9,429,True,6.28,Josh Hazley,29,San Fernando,Análisis Predictivo y Modelado Estadístico
+4,364,True,4.89,Rock Bergstram,37,Hurlingham,Python para Análisis de Datos
+6,366,True,5.85,Fan McGrirl,27,Castro Barros,Minería de Datos y Machine Learning
+5,895,True,3.22,Scot Kitteringham,38,José C. Paz,Análisis de Datos con R
+2,282,True,7.17,Steffane Cheltnam,34,Avellaneda,Visualización de Datos con Power BI
+7,557,True,7.31,Beniamino Rattrie,32,Marcos Paz,Análisis de Datos en SQL
+7,327,True,5.5,Serena Lassey,30,Escobar,Análisis de Datos en SQL
+9,239,True,4.8,Cathie Graeber,38,San Isidro,Análisis Predictivo y Modelado Estadístico
+1,281,True,5.87,Virginia Gytesham,41,San Isidro,Introducción al Análisis de Datos con Excel
+3,593,True,6.51,Carmon Meenehan,35,Punta Lara,Estadística para Análisis de Datos
+4,314,True,6.31,Albertina Fitzhenry,32,Lomas de Zamora,Python para Análisis de Datos
+6,896,True,5.87,Dulcy Oliva,34,Ituzaingó,Minería de Datos y Machine Learning
+7,17,True,6.09,Sissie Kirton,40,Tres de Febrero,Análisis de Datos en SQL
+5,915,True,5.66,Algernon Helsdon,35,Tres de Febrero,Análisis de Datos con R
+4,144,False,6.26,Codi Dooman,32,Cañuelas,Python para Análisis de Datos
+6,706,True,7.63,Tait Coop,32,Quilmes,Minería de Datos y Machine Learning
+2,832,True,5.85,Carry Statter,32,San Martín,Visualización de Datos con Power BI
+6,756,True,4.88,Clerkclaude Bayman,48,Ituzaingó,Minería de Datos y Machine Learning
+10,590,True,6.75,Gwenny Gorwood,34,Quilmes,Data Science para No Científicos
+4,394,True,7.74,Elianora Dykins,33,Morovín,Python para Análisis de Datos
+8,658,False,5.88,Ana Thorneley,38,San Fernando,Big Data y Procesamiento de Datos
+9,769,True,4.84,Friedrick Braidon,37,Pilar,Análisis Predictivo y Modelado Estadístico
+9,619,False,6.19,Mickie Salliss,36,San Miguel,Análisis Predictivo y Modelado Estadístico
+9,389,True,5.95,Anitra Wild,34,Lomas de Zamora,Análisis Predictivo y Modelado Estadístico
+6,716,True,6.57,Frants Bear,31,Castro Barros,Minería de Datos y Machine Learning
+8,748,True,5.45,Alard Harlowe,33,Punta Lara,Big Data y Procesamiento de Datos
+5,665,True,5.64,Stirling Berrycloth,37,Adrogué,Análisis de Datos con R
+4,874,True,8.02,Eimile Diggell,45,Monte,Python para Análisis de Datos
+9,469,True,3.78,Beatrix Ambroz,23,Quilmes,Análisis Predictivo y Modelado Estadístico
+9,59,True,5.8,Louisa Lebang,36,San Martín,Análisis Predictivo y Modelado Estadístico
+2,302,True,4.05,Wheeler Keeley,32,La Matanza,Visualización de Datos con Power BI
+2,592,True,0.83,Nonna Taphouse,43,Punta Lara,Visualización de Datos con Power BI
+4,914,True,8.42,Rutherford Wise,31,Moreno,Python para Análisis de Datos
+2,582,True,6.65,Bobina Pilmer,27,Adrogué,Visualización de Datos con Power BI
+5,595,False,5.35,Aimil Combes,31,José C. Paz,Análisis de Datos con R
+8,58,True,6.28,Nate Maasz,25,Punta Lara,Big Data y Procesamiento de Datos
+9,359,True,7.84,Noel Gravet,29,La Matanza,Análisis Predictivo y Modelado Estadístico
+2,462,True,7.07,Gloria Berresford,43,Lomas de Zamora,Visualización de Datos con Power BI
+10,390,False,3.37,Isabelita Sibun,36,Moreno,Data Science para No Científicos
+9,609,True,6.05,Sally Orable,46,Morovín,Análisis Predictivo y Modelado Estadístico
+1,101,True,5.68,Arnold Halcro,38,Castro Barros,Introducción al Análisis de Datos con Excel
+2,322,True,7.15,Sonja Jellybrand,27,Quilmes,Visualización de Datos con Power BI
+6,186,True,7.42,Garik Marrow,29,Morón,Minería de Datos y Machine Learning
+10,180,True,7.85,Kamilah Culwen,33,Ituzaingó,Data Science para No Científicos
+10,280,True,7.19,Berri Yanne,34,Merlo,Data Science para No Científicos
+8,248,True,4.87,Linea McIlroy,41,Castro Barros,Big Data y Procesamiento de Datos
+3,43,True,6.36,Dana Dudleston,28,Avellaneda,Estadística para Análisis de Datos
+4,24,True,5.4,Currey Storre,31,Ituzaingó,Python para Análisis de Datos
+6,166,True,7.63,Dale Trood,38,San Isidro,Minería de Datos y Machine Learning
+7,997,True,3.82,Perry Lamplugh,34,Quilmes,Análisis de Datos en SQL
+1,171,True,7.31,Grantham Brickham,35,Quilmes,Introducción al Análisis de Datos con Excel
+3,233,True,3.27,Corine Sheehy,25,Berazategui,Estadística para Análisis de Datos
+3,963,True,7.43,Lana Crissil,35,San Martín,Estadística para Análisis de Datos
+7,767,True,7.87,Murdock Pawlaczyk,34,Florencio Varela,Análisis de Datos en SQL
+6,556,True,4.99,De Gravenall,31,Tigre,Minería de Datos y Machine Learning
+3,513,True,7.58,Sianna Woodhams,33,Morón,Estadística para Análisis de Datos
+8,668,True,4.65,Alec Simpkins,27,Malvinas Argentinas,Big Data y Procesamiento de Datos
+7,347,True,5.94,Aurilia Londors,32,Ituzaingó,Análisis de Datos en SQL
+7,7,True,2.4,Gonzales Findlow,35,Punta Lara,Análisis de Datos en SQL
+9,869,True,5.62,Etheline Gittings,32,Berisso,Análisis Predictivo y Modelado Estadístico
+9,129,False,4.54,Wendeline Giacovelli,36,Malvinas Argentinas,Análisis Predictivo y Modelado Estadístico
+4,254,True,5.64,Norman Bresner,34,Berazategui,Python para Análisis de Datos
+1,951,True,6.65,Birdie Orrum,36,José C. Paz,Introducción al Análisis de Datos con Excel
+10,970,True,6.63,Zenia Brand-Hardy,37,Moreno,Data Science para No Científicos
+8,628,True,7.77,Katleen Dunlap,37,Merlo,Big Data y Procesamiento de Datos
+9,9,True,7.29,Lorenza Croley,30,Morón,Análisis Predictivo y Modelado Estadístico
+2,22,True,6.17,Reginauld Matthewson,41,La Plata,Visualización de Datos con Power BI
+2,222,True,5.85,Giorgi Pedwell,29,Merlo,Visualización de Datos con Power BI
+9,69,True,5.59,Lazare MacKegg,35,Morovín,Análisis Predictivo y Modelado Estadístico
+4,704,True,6.74,Ximenez Pendlebery,34,Banfield,Python para Análisis de Datos
+3,13,True,5.7,Care Rate,38,Ezeiza,Estadística para Análisis de Datos
+3,113,False,5.63,Michaella Molnar,34,La Matanza,Estadística para Análisis de Datos
+1,591,True,5.85,Toddie Beagley,36,La Plata,Introducción al Análisis de Datos con Excel
+2,732,True,8.02,Malissa Umbert,27,Lomas de Zamora,Visualización de Datos con Power BI
+10,760,True,8.43,Ernie Battram,29,Punta Lara,Data Science para No Científicos
+2,422,True,5.69,Dud Chittie,28,Avellaneda,Visualización de Datos con Power BI
+10,670,True,6.37,Frederic Swindon,36,Marcos Paz,Data Science para No Científicos
+6,476,True,6.0,Donny Macy,31,Tigre,Minería de Datos y Machine Learning
+6,256,True,5.37,Fiorenze Woodes,40,San Miguel,Minería de Datos y Machine Learning
+9,459,True,4.94,Leesa Gask,38,San Martín,Análisis Predictivo y Modelado Estadístico
+8,688,True,4.45,Emmy Swinden,35,Florencio Varela,Big Data y Procesamiento de Datos
+3,363,True,7.54,Athene Dyter,37,La Matanza,Estadística para Análisis de Datos
+7,687,True,4.74,Jarad Korneichik,29,San Martín,Análisis de Datos en SQL
+10,630,False,6.32,Karl Dunan,37,Ensenada,Data Science para No Científicos
+2,892,True,5.19,Antonina Shird,32,Monte,Visualización de Datos con Power BI
+9,259,True,5.39,Jaine Gobat,37,La Plata,Análisis Predictivo y Modelado Estadístico
+1,971,True,3.85,Sylas Botler,29,Morón,Introducción al Análisis de Datos con Excel
+5,45,False,8.04,Perice Hinners,30,San Isidro,Análisis de Datos con R
+5,815,True,5.55,Louie Ledgister,39,Malvinas Argentinas,Análisis de Datos con R
+10,100,True,8.17,Teodoro Schott,30,Avellaneda,Data Science para No Científicos
+2,252,True,6.87,Leonerd Ganning,33,Monte,Visualización de Datos con Power BI
+7,117,True,7.1,Orly McTrustrie,31,Pilar,Análisis de Datos en SQL
+3,603,True,5.17,Lanae Poulsen,37,Avellaneda,Estadística para Análisis de Datos
+3,153,True,5.5,Andros Goshawk,36,Hurlingham,Estadística para Análisis de Datos
+9,719,True,5.86,Farley Scala,28,Malvinas Argentinas,Análisis Predictivo y Modelado Estadístico
+1,811,True,5.53,Laraine MacNeilly,31,San Fernando,Introducción al Análisis de Datos con Excel
+5,645,True,4.84,Isobel Gutridge,37,Hurlingham,Análisis de Datos con R
+4,504,True,2.85,Donna Elnough,29,San Martín,Python para Análisis de Datos
+5,505,True,6.67,Anatol Ingledow,38,Berisso,Análisis de Datos con R
+9,279,True,2.24,Michaelina Riddington,35,Quilmes,Análisis Predictivo y Modelado Estadístico
+10,900,True,5.72,Shawna Marielle,31,Marcos Paz,Data Science para No Científicos
+5,485,True,6.24,Toni Gunning,38,La Plata,Análisis de Datos con R
+1,521,True,6.57,Baron Dyka,30,Moreno,Introducción al Análisis de Datos con Excel
+1,381,False,5.9,Harriett Merrell,34,San Martín,Introducción al Análisis de Datos con Excel
+3,723,True,7.35,Alvy Heinl,40,Vicente López,Estadística para Análisis de Datos
+6,806,True,4.45,Cole Handy,38,Marcos Paz,Minería de Datos y Machine Learning
+1,221,True,8.23,Hilly Czajka,26,San Miguel,Introducción al Análisis de Datos con Excel
+3,523,True,5.98,Kaja Luckes,38,Morón,Estadística para Análisis de Datos
+10,340,True,8.38,Charil Conaghy,35,Marcos Paz,Data Science para No Científicos
+4,604,True,4.78,Waite McTurk,32,La Plata,Python para Análisis de Datos
+7,957,True,5.37,Kore Silberschatz,36,Berisso,Análisis de Datos en SQL
+9,649,True,4.17,Sebastian Habishaw,26,José C. Paz,Análisis Predictivo y Modelado Estadístico
+10,660,True,6.3,Cal Groomebridge,36,Avellaneda,Data Science para No Científicos
+7,367,True,6.58,Clem Fibbit,33,Cañuelas,Análisis de Datos en SQL
+10,880,True,6.99,Tod Di Bartolomeo,32,Esteban Echeverría,Data Science para No Científicos
+5,755,True,5.25,Valentino Jess,40,Berisso,Análisis de Datos con R
+3,843,True,5.26,Georgette Kures,46,Berazategui,Estadística para Análisis de Datos
+3,313,True,4.49,Clare Kedwell,37,Morovín,Estadística para Análisis de Datos
+9,799,True,2.99,Maren Marham,40,Banfield,Análisis Predictivo y Modelado Estadístico
+4,184,True,7.91,Marlene St. Ledger,35,Lomas de Zamora,Python para Análisis de Datos
+8,908,True,6.23,Nydia Durbin,27,Ensenada,Big Data y Procesamiento de Datos
+8,218,False,5.53,Sinclair Monaghan,25,Esteban Echeverría,Big Data y Procesamiento de Datos
+4,484,True,4.59,Delinda Pudney,36,La Plata,Python para Análisis de Datos
+10,510,True,4.51,Drugi Lammert,32,Tigre,Data Science para No Científicos
+10,150,True,3.64,Conrade Slaght,39,Vicente López,Data Science para No Científicos
+9,899,True,4.56,Ginger Tunbridge,29,Punta Lara,Análisis Predictivo y Modelado Estadístico
+5,335,True,6.64,Armando Maciocia,37,Escobar,Análisis de Datos con R
+5,85,True,5.86,Quinta Martinot,35,San Isidro,Análisis de Datos con R
+4,684,True,8.92,Barbabas Clarae,39,Esteban Echeverría,Python para Análisis de Datos
+10,690,True,7.41,Emiline Whorf,37,San Fernando,Data Science para No Científicos
+6,436,True,4.14,Rickey Gatesman,37,Ezeiza,Minería de Datos y Machine Learning
+1,711,True,5.92,Tessie Eaves,35,Lanús,Introducción al Análisis de Datos con Excel
+2,332,True,8.07,Giavani Jizhaki,27,Berisso,Visualización de Datos con Power BI
+7,607,True,5.51,Tami Sisselot,34,Florencio Varela,Análisis de Datos en SQL
+8,508,False,6.9,Cassaundra Rowbottam,42,Pilar,Big Data y Procesamiento de Datos
+8,308,True,5.38,Bevan Addy,37,José C. Paz,Big Data y Procesamiento de Datos
+8,838,True,7.21,Roanne Musson,36,Morón,Big Data y Procesamiento de Datos
+7,27,True,5.24,Juliet Fernely,41,San Miguel,Análisis de Datos en SQL
+7,907,True,5.49,Tasha Neil,45,San Isidro,Análisis de Datos en SQL
+5,65,True,5.36,Karole Bushel,34,Berazategui,Análisis de Datos con R
+7,387,True,3.67,Mitzi Showers,30,Tres de Febrero,Análisis de Datos en SQL
+4,514,False,8.2,Elsy Arangy,28,Lanús,Python para Análisis de Datos
+4,934,True,5.81,Guillermo Doubleday,38,Morovín,Python para Análisis de Datos
+7,587,False,6.3,Rebecka Bruckshaw,41,Malvinas Argentinas,Análisis de Datos en SQL
+4,824,True,4.09,Philipa Skeldon,41,Marcos Paz,Python para Análisis de Datos
+10,50,True,6.56,Elly Pitway,27,Pilar,Data Science para No Científicos
+6,656,True,6.73,Moselle Fellona,31,Lanús,Minería de Datos y Machine Learning
+1,531,True,5.99,Dannie Gillino,41,Berazategui,Introducción al Análisis de Datos con Excel
+6,356,True,4.13,Arte Pardie,36,Ezeiza,Minería de Datos y Machine Learning
+7,857,True,6.39,Melisse Bartrap,37,San Isidro,Análisis de Datos en SQL
+4,294,True,6.64,Alfy Gohn,35,Malvinas Argentinas,Python para Análisis de Datos
+2,162,True,4.26,Heddie Wapple,35,Lanús,Visualización de Datos con Power BI
+5,965,True,7.22,Loria Corkell,42,Berazategui,Análisis de Datos con R
+9,399,True,4.5,Svend Rylatt,26,José C. Paz,Análisis Predictivo y Modelado Estadístico
+2,572,True,9.5,Dane Barde,35,Hurlingham,Visualización de Datos con Power BI
+6,666,True,4.41,Arv Treven,36,Morovín,Minería de Datos y Machine Learning
+2,362,True,6.12,Jilleen Angerstein,30,Malvinas Argentinas,Visualización de Datos con Power BI
+9,639,True,3.71,Joycelin Novacek,26,Escobar,Análisis Predictivo y Modelado Estadístico
+8,378,True,4.81,Jonathan Sprasen,32,Quilmes,Big Data y Procesamiento de Datos
+10,650,True,7.91,Benjamen Cavey,33,José C. Paz,Data Science para No Científicos
+5,575,True,3.89,Wilow Lovewell,20,San Isidro,Análisis de Datos con R
+9,229,True,6.36,Eimile Housegoe,34,Morón,Análisis Predictivo y Modelado Estadístico
+3,3,True,6.11,Glenn Pickavance,34,Hurlingham,Estadística para Análisis de Datos
+8,68,True,6.29,Garland Reeks,34,Lanús,Big Data y Procesamiento de Datos
+10,980,True,7.69,Galvan Giacovetti,36,Hurlingham,Data Science para No Científicos
+2,982,True,4.35,Phil Harbidge,33,Ituzaingó,Visualización de Datos con Power BI
+3,783,True,5.59,Raynor Latham,35,San Fernando,Estadística para Análisis de Datos
+10,910,True,8.08,Zahara Knowling,28,Florencio Varela,Data Science para No Científicos
+2,432,True,6.94,Sibyl Byham,25,Avellaneda,Visualización de Datos con Power BI
+9,939,True,6.12,Marco Mocquer,37,Moreno,Análisis Predictivo y Modelado Estadístico
+4,244,True,6.01,Free MacMaykin,34,Monte,Python para Análisis de Datos
+8,988,True,6.5,Sandye Rudolfer,32,Malvinas Argentinas,Big Data y Procesamiento de Datos
+2,442,True,5.36,Claybourne Tenaunt,30,Vicente López,Visualización de Datos con Power BI
+10,850,True,6.48,Lucy Semrad,38,Morovín,Data Science para No Científicos
+5,215,True,5.16,Grantham Maffia,38,Quilmes,Análisis de Datos con R
+8,558,True,3.62,Belia Monery,34,Vicente López,Big Data y Procesamiento de Datos
+8,518,True,5.34,Arluene Toy,40,Hurlingham,Big Data y Procesamiento de Datos
+1,911,False,8.04,Garvy Romaine,32,Esteban Echeverría,Introducción al Análisis de Datos con Excel
+6,996,True,7.86,Joletta Bricham,44,San Miguel,Minería de Datos y Machine Learning
+7,547,True,7.11,Virgie Hodcroft,30,Tigre,Análisis de Datos en SQL
+2,472,True,5.94,Mariel Gerrish,36,San Isidro,Visualización de Datos con Power BI
+8,148,True,4.54,Garv Tie,33,Vicente López,Big Data y Procesamiento de Datos
+2,812,True,5.37,Seumas Bathersby,42,Marcos Paz,Visualización de Datos con Power BI
+7,407,True,3.97,Vivi Pandie,24,Vicente López,Análisis de Datos en SQL
+8,128,True,6.33,Ilse Lally,27,Esteban Echeverría,Big Data y Procesamiento de Datos
+6,936,True,6.61,Richart Kermit,35,Ezeiza,Minería de Datos y Machine Learning
+1,701,True,5.38,Saundra Coverlyn,30,San Martín,Introducción al Análisis de Datos con Excel
+2,12,True,5.69,Rorie Aish,37,Monte,Visualización de Datos con Power BI
+3,683,True,5.6,Wilmar Jelfs,42,Lomas de Zamora,Estadística para Análisis de Datos
+7,847,True,2.98,Lissie Casper,29,San Miguel,Análisis de Datos en SQL
+1,51,True,3.4,Suzanna Josilevich,33,Malvinas Argentinas,Introducción al Análisis de Datos con Excel
+5,295,True,6.59,Eloise Hasely,32,Florencio Varela,Análisis de Datos con R
+10,940,True,5.97,Danya Hargrove,37,Berazategui,Data Science para No Científicos
+2,2,True,5.1,Stacee Cheatle,36,San Martín,Visualización de Datos con Power BI
+8,188,True,8.41,Imelda Lockitt,47,Marcos Paz,Big Data y Procesamiento de Datos
+5,685,True,2.13,Gaby Blois,29,Ituzaingó,Análisis de Datos con R
+2,42,True,5.51,Luisa Esley,24,Tres de Febrero,Visualización de Datos con Power BI
+6,676,True,6.82,Cyndie Filmer,41,Marcos Paz,Minería de Datos y Machine Learning
+2,802,True,6.81,Starlin Villa,27,Avellaneda,Visualización de Datos con Power BI
+9,39,True,7.89,Kelci Peiser,42,Ensenada,Análisis Predictivo y Modelado Estadístico
+8,918,True,8.43,Cecilio Lile,33,San Fernando,Big Data y Procesamiento de Datos
+1,841,True,5.77,Norby McKag,32,Pilar,Introducción al Análisis de Datos con Excel
+9,119,True,9.32,Rodrique Shingfield,19,San Fernando,Análisis Predictivo y Modelado Estadístico
+8,228,True,6.18,Dania Kemwall,35,San Fernando,Big Data y Procesamiento de Datos
+8,398,True,4.38,Murvyn Lemonnier,37,Quilmes,Big Data y Procesamiento de Datos
+6,686,True,7.29,Kristoforo Lewsy,38,Malvinas Argentinas,Minería de Datos y Machine Learning
+10,870,True,6.62,Kathryne Urrey,33,José C. Paz,Data Science para No Científicos
+6,446,True,6.53,Anthe Doughill,33,Quilmes,Minería de Datos y Machine Learning
+4,444,True,6.44,Ferguson McFarland,36,Berisso,Python para Análisis de Datos
+9,569,True,6.03,Annice Cudihy,36,Berisso,Análisis Predictivo y Modelado Estadístico
+5,875,True,4.34,Karlen Kilfether,37,Castro Barros,Análisis de Datos con R
+4,974,True,2.9,Omar Falkinder,27,Marcos Paz,Python para Análisis de Datos
+6,106,True,6.65,Andrea Pulley,41,Cañuelas,Minería de Datos y Machine Learning
+10,860,True,6.49,Cammy Howgate,35,La Plata,Data Science para No Científicos
+8,978,True,4.92,Christophorus Deacon,35,General Rodríguez,Big Data y Procesamiento de Datos
+10,160,True,7.37,Harwell Breitler,35,Merlo,Data Science para No Científicos
+3,283,True,7.4,Benedetta de Clerk,33,Hurlingham,Estadística para Análisis de Datos
+6,956,False,5.23,Jolee Tynan,33,Monte,Minería de Datos y Machine Learning
+4,554,True,5.14,Natalie Latore,36,Marcos Paz,Python para Análisis de Datos
+3,243,True,6.15,Fair Thorsen,32,Monte,Estadística para Análisis de Datos
+2,762,True,3.54,Kirstin McCumskay,37,Pilar,Visualización de Datos con Power BI
+2,782,True,6.1,Madeleine Maplesden,37,Lomas de Zamora,Visualización de Datos con Power BI
+5,175,True,5.88,Chelsey Catterell,41,Cañuelas,Análisis de Datos con R
+10,950,True,6.44,Christel Miguet,31,Florencio Varela,Data Science para No Científicos
+10,840,True,5.78,Elaine Barkworth,34,San Miguel,Data Science para No Científicos
+10,720,True,3.64,Laurella Brauns,38,Banfield,Data Science para No Científicos
+6,836,True,6.96,Paola Grimmer,20,Cañuelas,Minería de Datos y Machine Learning
+1,861,False,3.46,Chantalle Greenalf,36,Avellaneda,Introducción al Análisis de Datos con Excel
+4,454,True,4.88,Jayne Turbill,25,Merlo,Python para Análisis de Datos
+7,227,True,3.86,Stanley Haddrill,34,Berisso,Análisis de Datos en SQL
+1,231,True,4.74,Isidor Hixson,27,Avellaneda,Introducción al Análisis de Datos con Excel
+10,420,True,7.61,Will Jemison,30,Ensenada,Data Science para No Científicos
+2,182,True,6.33,Belicia Spieck,42,San Isidro,Visualización de Datos con Power BI
+10,80,True,8.51,Madalyn Worcester,37,Punta Lara,Data Science para No Científicos
+4,764,True,4.16,Jermaine Kerr,29,San Isidro,Python para Análisis de Datos
+4,754,True,7.18,Clerc Jepp,30,San Miguel,Python para Análisis de Datos
+7,257,True,5.61,Kylynn Alten,32,San Martín,Análisis de Datos en SQL
+9,599,True,5.05,Alika Breckin,36,San Isidro,Análisis Predictivo y Modelado Estadístico
+6,76,True,6.08,Lyn Bentote,33,Merlo,Minería de Datos y Machine Learning
+2,352,True,6.61,Lloyd Martinon,38,San Isidro,Visualización de Datos con Power BI
+4,344,True,5.14,Dasie Batsford,39,La Plata,Python para Análisis de Datos
+9,789,True,5.32,Susi Lockley,42,Ituzaingó,Análisis Predictivo y Modelado Estadístico
+8,998,True,7.9,Gert Nuss,28,Marcos Paz,Big Data y Procesamiento de Datos
+10,490,False,8.12,Tatum Tiffin,30,Avellaneda,Data Science para No Científicos
+2,102,True,7.19,Myrwyn Kipling,25,Esteban Echeverría,Visualización de Datos con Power BI
+2,942,True,5.77,Oralie Ganiclef,32,Ensenada,Visualización de Datos con Power BI
+3,293,True,7.01,Rhys Cours,22,Tres de Febrero,Estadística para Análisis de Datos
+5,105,True,6.23,Carmon de Clerq,27,Avellaneda,Análisis de Datos con R
+10,890,True,4.36,Rivy de Clerk,39,Ituzaingó,Data Science para No Científicos
+5,865,True,7.27,Beret Saura,33,Pilar,Análisis de Datos con R
+9,729,True,5.92,Humfrid Nys,36,Tres de Febrero,Análisis Predictivo y Modelado Estadístico
+5,785,True,5.03,Min Viger,30,Avellaneda,Análisis de Datos con R
+7,717,True,6.03,Nalani Helm,31,San Isidro,Análisis de Datos en SQL
+10,830,True,5.96,Bill Penddreth,28,Quilmes,Data Science para No Científicos
+10,480,True,3.81,Mathe Babington,30,La Matanza,Data Science para No Científicos
+8,548,True,6.39,Veronike Davies,30,Escobar,Big Data y Procesamiento de Datos
+5,855,True,6.66,Marni Blowne,31,Quilmes,Análisis de Datos con R
+6,116,True,7.28,Sunny Growcott,36,Castro Barros,Minería de Datos y Machine Learning
+1,131,True,6.52,Morganica Spradbery,34,La Plata,Introducción al Análisis de Datos con Excel
+8,638,True,7.62,Jayme Pirolini,30,San Martín,Big Data y Procesamiento de Datos
+7,987,True,4.84,Matthaeus Riddiough,29,Tres de Febrero,Análisis de Datos en SQL
+8,338,True,3.44,Raynell Boyton,37,Marcos Paz,Big Data y Procesamiento de Datos
+6,516,True,5.44,Russell MacKeeg,33,Adrogué,Minería de Datos y Machine Learning
+10,70,True,6.29,Farand Bignell,31,San Miguel,Data Science para No Científicos
+10,560,True,5.28,Emelia McMullen,40,Morovín,Data Science para No Científicos
+8,948,True,4.48,Benedikt Malpass,37,Avellaneda,Big Data y Procesamiento de Datos
+8,348,True,6.37,Edith Richin,34,La Plata,Big Data y Procesamiento de Datos
+7,137,True,7.01,Marthe Greenacre,29,Banfield,Análisis de Datos en SQL
+8,778,True,3.29,Benita Carding,33,Merlo,Big Data y Procesamiento de Datos
+3,973,True,4.86,Bret Castagneri,24,General Rodríguez,Estadística para Análisis de Datos
+8,268,False,7.53,Elsbeth Gerring,29,General Rodríguez,Big Data y Procesamiento de Datos
+4,994,True,9.04,Sybille Brierton,40,Quilmes,Python para Análisis de Datos
+2,372,True,5.47,Abey Hurich,31,Quilmes,Visualización de Datos con Power BI
+4,534,True,6.17,Mitchel Braban,23,Pilar,Python para Análisis de Datos
+1,961,True,5.98,Lynne McMullen,35,José C. Paz,Introducción al Análisis de Datos con Excel
+6,326,True,3.7,Hermina Birchner,33,Esteban Echeverría,Minería de Datos y Machine Learning
